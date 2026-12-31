@@ -98,7 +98,7 @@ textarea.input{min-height:96px;resize:vertical}
 .trust{display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:center;list-style:none;padding:0;margin:0;font-size:14px;font-weight:600;color:var(--mu)}.trust li{display:flex;gap:8px;align-items:center}.trust svg{color:var(--g)}
 .hvx{position:relative;margin:72px auto 0;max-width:1080px}
 .hwin{position:relative;background:#fff;border:1px solid rgba(21,33,26,.08);border-radius:24px 24px 0 0;border-bottom:0;box-shadow:0 -2px 0 rgba(255,255,255,.6) inset,0 50px 100px -30px rgba(21,45,26,.35),0 30px 60px -30px rgba(21,45,26,.25);overflow:hidden}
-.wbar{display:flex;align-items:center;gap:7px;padding:13px 18px;background:#f7f9f6;border-bottom:1px solid var(--line)}.wbar i{width:11px;height:11px;border-radius:50%;background:#e3e7e2}.wbar i:nth-child(1){background:#ec8d8d}.wbar i:nth-child(2){background:#f0cd7c}.wbar i:nth-child(3){background:#9cc79a}.wbar span{margin-inline-start:14px;font-size:13px;font-weight:600;color:var(--mu)}
+.wbar{display:flex;align-items:center;gap:7px;padding:13px 18px;background:#f7f9f6;border-bottom:1px solid var(--line)}.wbar i{width:11px;height:11px;border-radius:50%;background:#e3e7e2}.wbar i:nth-child(1){background:#ec8d8d}.wbar i:nth-child(2){background:#f0cd7c}.wbar i:nth-child(3){background:#9cc79a}.wbar span{margin-inline-start:14px;font-size:13px;font-weight:600;color:var(--mu)}.exb{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:#7a5410;background:#fbf1d9;border:1px solid #efd9a3;border-radius:999px;padding:4px 11px;white-space:nowrap}.exb svg{color:#b07b14}
 .hdash{display:grid;grid-template-columns:60px minmax(0,1fr) 270px;min-height:330px}
 .hside{background:#2a332f;display:grid;align-content:start;gap:10px;padding:18px 0;justify-items:center}.hside span{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;color:#8e9992;font-size:15px}.hside span.on{background:var(--g);color:#fff}
 .hmain{padding:32px 34px;display:grid;gap:34px;align-content:center;background:linear-gradient(180deg,#fbfcfa,#fff)}
@@ -372,6 +372,7 @@ textarea.input{min-height:96px;resize:vertical}
 @media(max-width:560px){.evr{flex-wrap:wrap}.evr>.btn{margin-inline-start:70px}.cvi{flex-direction:column;align-items:flex-start;padding:0 20px 20px}.cvi>.lt{margin-top:-48px}.cvt{width:100%}.cva{flex-wrap:wrap}}
 @media(max-width:1260px){.pn{display:none}}
 @media(max-width:960px){.tpi{justify-items:start;text-align:start}.pfg>div:first-child{grid-column:1/-1}.pfg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.wbar span{display:none}}
 @media(max-width:720px){.reqs{flex-direction:column;align-items:flex-start;width:max-content;max-width:100%;margin-inline:auto}}
 @media(max-width:560px){.pfg{grid-template-columns:1fr 1fr;gap:28px 20px}.pf .brand b{white-space:normal}}
 
@@ -402,7 +403,7 @@ heroT:'Where Emirati and Lebanese Companies Meet and Do Business',
 heroS:'The business platform of the Joint UAE–Lebanon Business Council. Every company is vetted by a joint committee of both sides, every profile is checked by AI, and every opportunity is reviewed before it goes live.',
 explore:'Explore the Platform',
 t1:'Joint vetting committee',t2:'AI-verified profiles',t3:'Arabic and English',
-hvBar:'Matchmaking · OPP-27-014',hvSeek:'Seeking private-sector investment<br>USD 3–5 million',hvInv:'Agri-food investor<br>Abu Dhabi',hvMatch:'AI match',
+hvBar:'Matchmaking',hvEx:'Illustrative example',hvSeek:'Seeking private-sector investment<br>USD 3–5 million',hvInv:'Agri-food investor<br>Abu Dhabi',hvMatch:'AI match',
 hs1:'Posted',hs2:'Reviewed',hs3:'Interest',hs4:'Accepted',hs5:'Data room',
 hvV:'Both companies vetted by the joint committee',hvD:'Data room open · view-only',hvB1:'AI-verified profiles',
 statLead:'The momentum is there. The platform keeps it going between events.',
@@ -545,7 +546,7 @@ heroT:'حيث تلتقي الشركات الإماراتية واللبناني�
 heroS:'منصة الأعمال التابعة لمجلس الأعمال الإماراتي اللبناني المشترك. تخضع كل شركة لتدقيق لجنة مشتركة من الجانبين، ويُراجَع كل ملف بالذكاء الاصطناعي، وتُدقَّق كل فرصة قبل إتاحتها.',
 explore:'استكشف المنصة',
 t1:'لجنة تدقيق مشتركة',t2:'ملفات موثّقة بالذكاء الاصطناعي',t3:'بالعربية والإنجليزية',
-hvBar:'المطابقة · OPP-27-014',hvSeek:'تبحث عن استثمار من القطاع الخاص<br>3–5 ملايين دولار',hvInv:'مستثمر في الأغذية الزراعية<br>أبوظبي',hvMatch:'توافق',
+hvBar:'المطابقة',hvEx:'مثال توضيحي',hvSeek:'تبحث عن استثمار من القطاع الخاص<br>3–5 ملايين دولار',hvInv:'مستثمر في الأغذية الزراعية<br>أبوظبي',hvMatch:'توافق',
 hs1:'النشر',hs2:'المراجعة',hs3:'الاهتمام',hs4:'القبول',hs5:'غرفة البيانات',
 hvV:'الشركتان مدقَّقتان من اللجنة المشتركة',hvD:'غرفة البيانات مفتوحة · للعرض فقط',hvB1:'ملفات موثّقة بالذكاء الاصطناعي',
 statLead:'الزخم قائم، والمنصة تحافظ عليه بين الفعاليات.',
@@ -787,7 +788,7 @@ function mini(k){
 }
 function heroVisual(){
  const a=co('cedar'),b=co('ghaf');
- return `<div class="hvx" aria-hidden="true"><div class="hwin"><div class="wbar"><i></i><i></i><i></i><span>${t('hvBar')}</span></div>
+ return `<div class="hvx" aria-hidden="true"><div class="hwin"><div class="wbar"><i></i><i></i><i></i><span>${t('hvBar')}</span><em class="exb">${ic('circle-info')} ${t('hvEx')}</em></div>
  <div class="hdash"><aside class="hside">${['house','address-book','briefcase','folder-open','calendar-days','landmark'].map((x,i)=>`<span class="${i===2?'on':''}">${ic(x)}</span>`).join('')}</aside>
  <div class="hmain"><div class="pair">
    <div class="pc">${flag('LB')}<span class="lt" style="background:${a.c}">${L(a,'name')[0]}</span><b>${L(a,'name')}</b><small>${t('hvSeek')}</small></div>
