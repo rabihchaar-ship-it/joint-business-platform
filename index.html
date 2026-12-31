@@ -122,6 +122,9 @@ textarea.input{min-height:96px;resize:vertical}
 .hrail{--cy:17px}.hrail li>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--line2);color:transparent;font-size:13px;transition:background .35s,border-color .35s,color .35s}
 .hrail li.done>span{background:var(--g);border-color:var(--g);color:#fff}.hrail li:last-child.done>span{background:var(--ink);border-color:var(--ink)}
 .hrail small{font-size:12px;font-weight:600;color:var(--mu)}.hrail li.done small{color:var(--ink)}
+.hrail li{padding-inline:3px}.hrail small{line-height:1.25}
+@media(max-width:480px){.hrail small{font-size:11px}}
+@media(max-width:374px){.hrail li{padding-inline:2px}.hrail small{font-size:10px}}
 /* partners strip */
 .init{border-block:1px solid var(--line);background:#fff}.init .wrap{display:flex;justify-content:center;align-items:center;gap:14px 36px;flex-wrap:wrap;padding-block:24px;color:var(--mu);font-size:14px}.init b{display:flex;gap:10px;align-items:center;color:var(--ink);font-size:15px;font-weight:600}
 /* stats */
