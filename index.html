@@ -334,7 +334,7 @@ textarea.input{min-height:96px;resize:vertical}
 .cgrid,.hgrid{grid-template-columns:1fr}.span2{grid-column:auto}.ms{grid-template-columns:1fr}.sb{position:static;height:auto;flex-direction:row;overflow-x:auto;padding:10px}.sb nav{display:flex;gap:4px}.sb nav a{flex:none}.sb nav a span{white-space:nowrap}.sbf,.sbb{display:none}.mn{display:none}.drg{grid-template-columns:1fr}.g2,.rg,.og2,.pg,.g3f{grid-template-columns:1fr}.mc{padding:20px}.mt{padding:10px 16px}}
 @media(max-width:720px){.sec{padding-block:72px}.hdash{grid-template-columns:1fr}.hside{display:none}.hmain{padding:20px}.pair{grid-template-columns:1fr;gap:12px}.plk{display:none}.fchip{display:none}.stats3{grid-template-columns:1fr;gap:28px}.stats3>div{border-inline-start:0}.mrail small{display:none}.token{display:none}.track{padding-top:0}.mrail li button>span{width:42px;height:42px;font-size:15px}.mrail{--cy:21px}.mpanel{height:200px}.scene[data-sc="3"]{grid-template-columns:1fr;justify-items:center}}
 .harcs{-webkit-mask-image:radial-gradient(ellipse 34% 62% at 50% 36%,transparent 55%,#000 92%);mask-image:radial-gradient(ellipse 34% 62% at 50% 36%,transparent 55%,#000 92%)}.carcs{-webkit-mask-image:radial-gradient(ellipse 36% 70% at 50% 45%,transparent 50%,#000 95%);mask-image:radial-gradient(ellipse 36% 70% at 50% 45%,transparent 50%,#000 95%)}
-@media(max-width:560px){.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:18px}.tabs button{justify-content:center;padding:10px 8px;font-size:13.5px;white-space:normal;text-align:center}.url{flex-wrap:wrap;padding:8px}.url .btn{width:100%}.scenes{height:430px}.scene{padding:22px}.pa .btn.ghost{display:none}.ph .brand span{display:none}.phi{gap:12px}.pa{margin-inline-start:auto}.bento,.aig3,.g3,.cng,.cbx{grid-template-columns:1fr}.bx:nth-child(5){width:100%}.urlrow{grid-template-columns:1fr}.ff{grid-template-columns:1fr auto}.ff small{grid-column:1/-1}.tabs{justify-content:flex-start}.dcard{padding:28px}}
+@media(max-width:560px){.tabs{display:grid;grid-template-columns:1fr 1fr;width:100%;border-radius:18px}.tabs button{justify-content:flex-start;padding:10px 12px;font-size:13.5px;white-space:normal;text-align:start}.url{flex-wrap:wrap;padding:8px}.url .btn{width:100%}.scenes{height:auto;display:grid}.scenes>.scene{position:relative;inset:auto;grid-area:1/1}.scene{padding:22px}.pa .btn.ghost{display:none}.ph .brand span{display:none}.phi{gap:12px}.pa{margin-inline-start:auto}.bento,.aig3,.g3,.cng,.cbx{grid-template-columns:1fr}.bx:nth-child(5){width:100%}.urlrow{grid-template-columns:1fr}.ff{grid-template-columns:1fr auto}.ff small{grid-column:1/-1}.tabs{justify-content:flex-start}.dcard{padding:28px}}
 .card.gwi{padding:18px 20px;margin-bottom:12px;border:1px solid var(--line)}
 
 /* ===== alignment rules: equal boxes per row ===== */
@@ -371,6 +371,10 @@ textarea.input{min-height:96px;resize:vertical}
 .pn{gap:6px!important}.pn button{white-space:nowrap;padding:9px 12px!important;font-size:15px!important}.mc{padding-bottom:104px}
 @media(max-width:560px){.evr{flex-wrap:wrap}.evr>.btn{margin-inline-start:70px}.cvi{flex-direction:column;align-items:flex-start;padding:0 20px 20px}.cvi>.lt{margin-top:-48px}.cvt{width:100%}.cva{flex-wrap:wrap}}
 @media(max-width:1260px){.pn{display:none}}
+@media(max-width:960px){.tpi{justify-items:start;text-align:start}.pfg>div:first-child{grid-column:1/-1}.pfg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.reqs{flex-direction:column;align-items:flex-start;width:max-content;max-width:100%;margin-inline:auto}}
+@media(max-width:560px){.pfg{grid-template-columns:1fr 1fr;gap:28px 20px}.pf .brand b{white-space:normal}}
+
 .g2.top{align-items:stretch!important}.g2.top>.card{display:flex;flex-direction:column}.env .tiny{margin-top:auto}
 .pls .pci{padding:15px 0}
 @media(max-width:1180px){.cng{grid-template-columns:1fr 1fr!important}.cng form{grid-column:1/-1}}
@@ -416,8 +420,6 @@ free:'Free',pilot:'Pilot',
 bnT:'Who Benefits',bnS:'Every service works in both directions: private-sector investment, services and partnerships flow from the UAE to Lebanon and from Lebanon to the UAE.',
 b1:'Emirati Companies',b1a:'Partners, suppliers and talent in Lebanon',b1b:'Private-sector investment opportunities in Lebanon, and Lebanese investors',b1c:'Easier access to Lebanese services and markets',
 b2:'Lebanese Companies',b2a:'Partners, suppliers and talent in the UAE',b2b:'Private-sector investment opportunities in the UAE, and Emirati investors',b2c:'Easier access to Emirati services and markets',
-b3:'The Joint Council',b3a:'One place to run its five roles',b3b:'Data on member needs and deal flow',b3c:'Evidence for its three performance indicators',
-b4:'Both Governments',b4a:'A structured channel for bilateral private-sector investment',b4b:'Insight on barriers, as input to policy and trade talks',b4c:'Links to their own investment services',
 mbT:'How Membership Works',mbS:'Five steps from your website address to full access. A person on the joint vetting committee takes the final decision.',
 m1:'Apply',m1d:'Enter your company website. AI drafts your profile in Arabic and English.',
 m2:'Verify',m2d:'Upload your licence, chamber certificate and two references for AI checks.',
@@ -561,8 +563,6 @@ free:'مجانية',pilot:'تجريبية',
 bnT:'المستفيدون',bnS:'تعمل كل خدمة في الاتجاهين: تتدفق استثمارات القطاع الخاص والخدمات والشراكات من الإمارات إلى لبنان ومن لبنان إلى الإمارات.',
 b1:'الشركات الإماراتية',b1a:'شركاء وموردون وكفاءات في لبنان',b1b:'فرص لاستثمارات القطاع الخاص في لبنان، ومستثمرون لبنانيون',b1c:'وصول أيسر إلى الخدمات والأسواق اللبنانية',
 b2:'الشركات اللبنانية',b2a:'شركاء وموردون وكفاءات في الإمارات',b2b:'فرص لاستثمارات القطاع الخاص في الإمارات، ومستثمرون إماراتيون',b2c:'وصول أيسر إلى الخدمات والأسواق الإماراتية',
-b3:'المجلس المشترك',b3a:'منصة واحدة لأداء أدواره الخمسة',b3b:'بيانات عن احتياجات الأعضاء وحركة الصفقات',b3c:'أدلة لمؤشرات الأداء الثلاثة',
-b4:'حكومتا البلدين',b4a:'قناة منظَّمة لاستثمارات القطاع الخاص بين البلدين',b4b:'رؤى حول العوائق تدعم السياسات والمفاوضات التجارية',b4c:'روابط إلى خدماتهما الاستثمارية',
 mbT:'كيف تعمل العضوية',mbS:'خمس خطوات من رابط موقعك إلى الوصول الكامل، ويتخذ عضو في لجنة التدقيق المشتركة القرار النهائي.',
 m1:'التقديم',m1d:'أدخل موقع شركتك، ويُعِدّ الذكاء الاصطناعي ملفك بالعربية والإنجليزية.',
 m2:'التحقق',m2d:'ارفع رخصتك وشهادة الغرفة ومرجعين لفحصها بالذكاء الاصطناعي.',
@@ -809,7 +809,7 @@ function landing(){
  const mem=['m1','m2','m3','m4','m5'];
  const mm=[['pen-to-square','k1',0],['user-check','k2',1],['eye','k3',0],['paper-plane','k4',0],['scale-balanced','k5',1],['folder-open','k6',0],['handshake','k7',0]];
  const ai=[['id-card','a1'],['fingerprint','a2'],['magnifying-glass-chart','a3'],['arrows-left-right','a4'],['folder-open','a5'],['comments','a6']];
- const ben=[['AE','b1'],['LB','b2'],['sitemap','b3'],['building-columns','b4']];
+ const ben=[['AE','b1'],['LB','b2']];
  return pubHead()+`
 <section class="hero" id="s-platform"><div class="glow"></div><svg class="harcs" viewBox="0 0 1440 700" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 700 C 300 560, 560 300, 720 -20" stroke="#4C8849" stroke-width="2" fill="none" opacity=".35"/><path d="M1500 700 C 1140 560, 880 300, 720 -20" stroke="#DB4E4E" stroke-width="2" fill="none" opacity=".3"/><path d="M40 720 C 380 560, 620 300, 760 -20" stroke="#313937" stroke-width="1.5" fill="none" opacity=".12"/></svg>
 <div class="wrap hcen"><span class="kick">${flag('AE')}${flag('LB')}<span>${t('heroK')}</span></span><h1>${t('heroT')}</h1><p class="lede">${t('heroS2')}</p><div class="hbt"><a class="btn lg" href="#apply">${t('apply')} ${ic('arrow-right','flip')}</a><a class="btn ghost lg" href="#member">${t('explore')}</a></div>
