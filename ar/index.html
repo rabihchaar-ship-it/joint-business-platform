@@ -437,7 +437,7 @@ body.mopen{overflow:hidden}
 .wrapseg{display:flex;flex-wrap:wrap;gap:6px;border-radius:16px}.sg{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;cursor:pointer;font-weight:700;font-size:14px;color:var(--tx)}.sg input{accent-color:var(--gt);width:18px;height:18px}.sg:has(input:checked){background:var(--tint);color:var(--ink)}
 .err{color:#b23a3a;font-size:13px;font-weight:600;min-height:0}.input[aria-invalid=true]{border-color:#c94a4a}
 .cons{align-items:flex-start;font-weight:600}.cons input{margin-top:3px;flex:none}.cons a{color:var(--g2);text-decoration:underline}
-.done{display:grid;justify-items:center;text-align:center;gap:10px;padding:32px 8px}.done>svg{font-size:40px;color:var(--gt)}.done p{max-width:52ch;color:var(--tx)}
+.rgdone{display:grid;justify-items:center;text-align:center;gap:10px;padding:32px 8px}.rgdone>svg{font-size:40px;color:var(--gt)}.rgdone p{max-width:52ch;color:var(--tx)}
 .lgl{display:grid;gap:14px;padding-inline-start:22px;margin:20px 0;color:var(--ink);font-size:17px;line-height:1.65}
 [dir=rtl] p,[dir=rtl] .lgl{line-height:1.8}
 @media(max-width:1260px){.mnb{display:grid}}
@@ -609,6 +609,8 @@ body.mopen{overflow:hidden}
 .secH .lk{white-space:nowrap;flex:none}.secH>:first-child{min-width:0;flex:1 1 auto}
 
 @media(max-width:374px){.secH{flex-wrap:wrap;row-gap:6px}.secH>:first-child{flex:1 1 100%}}
+
+.pair{align-items:stretch}.pc{align-content:start}
 </style>
 </head>
 <body>
@@ -1329,7 +1331,7 @@ function register(){
  <fieldset class="field"><legend>${t('rgSeek')}</legend><div class="cbx">${['rgS1','rgS2','rgS3','rgS4'].map(k=>`<label class="tg"><input type="checkbox" name="seek" value="${k}"> ${t(k)}</label>`).join('')}</div></fieldset>
  <div class="field"><label for="rMsg">${t('rgMsg')}</label><textarea class="input" id="rMsg" rows="4"></textarea></div>
  <label class="tg blk cons"><input type="checkbox" id="rCons"> <span>${t('rgConsent')}</span></label><small class="err" id="rCons-e"></small>
- <div class="ma"><button class="btn lg" type="submit">${t('rgSend')} ${ic('paper-plane','flip')}</button></div></form><div class="done" id="regDone" hidden>${ic('circle-check')}<h2>${t('rgDoneT')}</h2><p>${t('rgDone')}</p><a class="btn ghost" href="#home">${t('backHome')}</a></div></div></div></main>`+pubFoot()}
+ <div class="ma"><button class="btn lg" type="submit">${t('rgSend')} ${ic('paper-plane','flip')}</button></div></form><div class="rgdone" id="regDone" hidden>${ic('circle-check')}<h2>${t('rgDoneT')}</h2><p>${t('rgDone')}</p><a class="btn ghost" href="#home">${t('backHome')}</a></div></div></div></main>`+pubFoot()}
 function legal(k){const tt=k==='terms'?'tmT':'pvT',items=t(k==='terms'?'tm':'pv');
  return pubHead()+`<main id="main" tabindex="-1" class="lpg"><div class="wrap narrow"><a class="lk back" href="#home">${ic('arrow-left','flip')} ${t('backHome')}</a><div class="card pad lg"><h1>${t(tt)}</h1><p class="note">${ic('circle-info')}<span>${t('lgDraft')}</span></p><ol class="lgl">${items.map(x=>`<li>${x}</li>`).join('')}</ol><p class="tiny muted">${t('ver')}</p></div></div></main>`+pubFoot()}
 function demoBar(h){
