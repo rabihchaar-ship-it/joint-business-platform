@@ -475,6 +475,140 @@ body.mopen{overflow:hidden}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;margin:-1px;padding:0;border:0}
 
 [hidden]{display:none!important}
+
+/* ===== v1.5: phone and tablet finesse ===== */
+.dbsh{display:none}
+.rail li{align-content:start}
+.hh p{display:block}.hh p svg{display:inline-block;vertical-align:-2px;margin-inline-end:6px}
+.hh h1{flex-wrap:wrap;row-gap:2px}.h1s i{font-style:normal}
+.meta .mi{display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+.mo .os>span:not(.chip){flex:1 1 0;min-width:14ch}
+.ck{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:10px}.ck small{white-space:nowrap;text-align:end}
+.stp em{font-style:normal}
+@media(max-width:960px){
+ .sb{scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);scroll-behavior:smooth}
+ [dir=rtl] .sb{-webkit-mask-image:linear-gradient(270deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(270deg,#000 calc(100% - 36px),transparent)}
+ .sb::-webkit-scrollbar{display:none}.sb nav{padding-inline-end:28px}
+}
+@media(max-width:720px){
+ .mrail li button>span{width:38px;height:38px;font-size:14px}.mrail{--cy:19px}.mrail li.on button>span{transform:scale(1.06);box-shadow:0 0 0 6px rgba(76,136,73,.14)}.mrail li.hum.on button>span{box-shadow:0 0 0 6px rgba(21,33,26,.1)}
+ .reqs{margin-inline:0;padding-inline:4px}
+}
+@media(max-width:560px){
+ /* public pages */
+ .harcs,.carcs{display:none}
+ .bigflag{width:64px;height:64px}.tpi h3{font-size:21px}.tp.on{padding:24px 20px;gap:22px}
+ .gvk h3{line-height:1.3}
+ .tabs button{gap:6px;padding:10px}
+ .hero .tr,.trust3{column-gap:18px}
+ .input,select.input,textarea.input,.sr input{font-size:16px}
+ #regF .ma{justify-content:stretch}#regF .ma .btn{width:100%}
+ /* demo bar: one row of controls, then the viewpoint switch */
+ .dbl{display:none}.dbsh{display:inline}
+ .dbr{flex-wrap:wrap;row-gap:8px}.dba{gap:6px}.dbar .btn.sm{min-height:40px}.dbar .btn.dbi{width:40px}
+ .dbv{width:100%;order:3;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.dbv a{justify-content:center;padding:0 6px;font-size:13px;min-height:38px}
+ .dbt{gap:8px 12px}.dbc{font-size:14px}
+ /* application steps: numbers, with the current step named */
+ .stp{gap:6px;flex-wrap:nowrap}.stp li{padding:4px}.stp li em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .stp li.a{padding-inline-end:14px}[dir=rtl] .stp li.a{padding-inline:14px 4px}.stp li.a em{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+ .stp li.d span{background:var(--tint);color:var(--g2)}
+ .aph h1{font-size:30px}
+ .card .row:has(>.big){display:grid;gap:14px}.big{display:flex;align-items:baseline;gap:8px;font-size:40px}.big small{font-size:15px}
+ .up1{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:start;column-gap:12px;row-gap:10px}.up1 .pdf{padding-top:2px}
+ .up1>.btn,.up1>.chip{grid-column:2;justify-self:start;margin:0!important}.up1 small{overflow-wrap:anywhere}
+ .ck{padding:12px 0;font-size:15px}
+ .eh .chip{margin-inline-start:0}
+ .sgr{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;row-gap:6px}.sgr em{grid-column:2;text-align:start}
+ /* member area */
+ .hh h1{font-size:26px;line-height:1.2}.hh .h1s{flex-basis:100%;font-size:.8em;color:var(--mu)}.hh .h1s i{display:none}
+ .hh{margin-bottom:18px}.hh>.btn,.hh>div+.btn{width:100%}
+ .mt{gap:8px;padding:10px 14px}.mt .lang{padding:0 12px}.mt .lang svg{display:none}.mt .sr{padding:0 14px;min-width:0}.mt .sr input{min-width:0}
+ .me{padding:2px;background:none}.me .chev{display:none}
+ .aib{width:56px;height:56px;min-height:56px;padding:0;justify-content:center;border-radius:50%;bottom:18px;inset-inline-end:16px;font-size:18px}
+ .aibl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .mc{padding-bottom:96px}
+ .fb{display:grid;gap:10px}.fb>*{width:100%}
+ .fb .seg{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);border-radius:16px}
+ .fb .seg button{border-radius:12px;white-space:normal;line-height:1.25;justify-content:center;text-align:center;min-height:48px;padding:6px 10px;font-size:14px}
+ .fb select,.fb .sel{width:100%;max-width:none}
+ [data-eoi],.sentb.big2{width:100%;justify-content:center}
+ .fit b{font-size:24px}
+ .ea{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ea .btn{width:100%}.ea a.btn{grid-column:1/-1}.ea>.chip{justify-self:start}
+ .row2{flex-wrap:wrap}.aibx.row2 b{flex:1 1 calc(100% - 40px)}.aibx.row2 .btn{width:100%}
+ .meta{gap:6px 14px}.meta i{display:none}
+ .cva .btn{flex:1 1 auto}
+ .evr{flex-wrap:wrap;row-gap:10px}.evr>div:not(.dt){flex:1 1 calc(100% - 70px);min-width:0}.evr>.btn{margin-inline-start:70px}
+ /* stacked tables */
+ .tw{overflow:visible}
+ .drm .dt2 thead,.cq thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .drm .dt2,.drm .dt2 tbody,.cq,.cq tbody{display:block}
+ .drm .dt2 tr{display:grid;grid-template-columns:auto auto 1fr;column-gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .drm .dt2 td{border:0;padding:0;white-space:normal;font-size:13px;color:var(--mu)}
+ .drm .dt2 td:first-child{grid-column:1/-1;display:flex;gap:6px;align-items:flex-start;font-size:15px;color:var(--ink);font-weight:600;margin-bottom:4px;overflow-wrap:anywhere}
+ .drm .dt2 td:first-child svg{margin-top:3px;flex:none}
+ .drm .dt2 td[data-l]::before,.cq td[data-l]::before{content:attr(data-l) " · ";color:var(--mu);font-weight:600}
+ .cq tr{display:grid;gap:10px;padding:16px 0;border-bottom:1px solid var(--line)}.cq tr:last-child{border-bottom:0}
+ .cq td{display:block;border:0;padding:0;white-space:normal}.cq td[data-l]::before{display:block;content:attr(data-l);font-size:12px;margin-bottom:4px}
+ .cq td b{font-size:16px}.cqa{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.cqa .btn{width:100%;padding:0 8px}
+ .cq .chip{display:inline-flex}
+}
+@media(max-width:374px){
+ .dbt0 span{display:none}.dbar .btn.dbt0{width:40px;padding:0}
+ .stp li{padding:3px}.stp span{width:24px;height:24px;font-size:12px}
+ .cqa{grid-template-columns:1fr}
+}
+
+.tsh{display:none}
+@media(max-width:560px){.dbtl{display:none}.tsh{display:inline}
+ .dbv{display:flex}.dbv a{flex:1 1 auto;white-space:nowrap;padding:0 8px;font-size:12.5px}}
+@media(max-width:374px){.dbt0 .tsh{display:none}.vc{display:none}}
+
+.sr input{text-overflow:ellipsis}
+.dt2 td .chip svg{color:inherit;margin-inline-end:0}
+@media(max-width:560px){
+ .fb .seg{grid-template-columns:minmax(0,.55fr) minmax(0,1fr) minmax(0,1fr)}
+ .cq tr:first-child{padding-top:4px}
+ .cqa{grid-template-columns:1fr 1fr}.cqa .btn:nth-child(2){grid-column:1/-1;order:3}
+}
+@media(max-width:374px){.cqa{grid-template-columns:1fr 1fr}}
+
+.modal{min-width:0}.modal-bg{grid-template-columns:minmax(0,1fr)}
+@media(max-width:560px){
+ .modal-bg{padding:12px}.modal{padding:22px 20px;border-radius:16px}.modal h2{font-size:20px}
+ .modal .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);width:100%;border-radius:16px}
+ .modal .seg button{white-space:normal;border-radius:12px;line-height:1.25;justify-content:center;text-align:center;padding:8px 10px;min-height:48px;font-size:14px}
+ .modal .ma{flex-wrap:wrap}.modal .ma .btn{flex:1 1 auto}
+ .dmb{display:grid;grid-template-columns:1fr}.dmb [data-start]{order:-1}
+ .toast{inset-inline:12px;bottom:16px;max-width:none}
+ body:has(.aib) .toast{bottom:86px}
+}
+
+@media(max-width:720px){.hreg{display:none}}
+
+@media(max-width:900px){.fchip{display:none}.token{display:none}.mex{display:flex}.track{padding-top:0}}
+
+.hh h1:has(.h1s){column-gap:0}
+@media(max-width:900px){
+ .cvi{flex-direction:column;align-items:flex-start;padding:0 24px 24px}.cvi>.lt{margin-top:-48px}.cvt{width:100%}.cva{flex-wrap:wrap}
+ .meta{gap:6px 16px}.meta i{display:none}
+ .cq thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .cq,.cq tbody{display:block}
+ .cq tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px;padding:18px 0;border-bottom:1px solid var(--line)}.cq tr:last-child{border-bottom:0}.cq tr:first-child{padding-top:4px}
+ .cq td{display:block;border:0;padding:0;white-space:normal}.cq td:first-child,.cq td:last-child{grid-column:1/-1}
+ .cq td[data-l]::before{display:block;content:attr(data-l);font-size:12px;font-weight:600;color:var(--mu);margin-bottom:4px}
+ .cq td b{font-size:16px}.cq .chip{display:inline-flex}
+ .cqa{display:flex;gap:8px;flex-wrap:wrap}
+}
+
+@media(max-width:560px){
+ .cq tr{grid-template-columns:minmax(0,1fr);gap:10px;padding:16px 0}
+ .cqa{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cqa .btn{width:100%;padding:0 8px}.cqa .btn:nth-child(2){grid-column:1/-1;order:3}
+ .cvi{padding:0 20px 20px}
+}
+
+.secH .lk{white-space:nowrap;flex:none}.secH>:first-child{min-width:0;flex:1 1 auto}
+
+@media(max-width:374px){.secH{flex-wrap:wrap;row-gap:6px}.secH>:first-child{flex:1 1 100%}}
 </style>
 </head>
 <body>
@@ -794,7 +928,7 @@ g4:'The full platform will process personal data under the UAE’s Federal Decre
 q5:'Who runs the platform?',a5q:'The Joint UAE–Lebanon Business Council, through its secretariat. Admission decisions rest with its joint vetting committee.',
 q6:'What happens after I register interest?',a6q:'Once the platform opens, the secretariat contacts you to start your application. In this prototype, the form is not yet connected.',
 ctaT2:'Register Your Company’s Interest',ctaS2:'Tell the Council secretariat about your company and what it seeks. It takes under a minute.',
-ver:'Concept prototype v1.4 · 31 December 2026',
+ver:'Concept prototype v1.5 · 31 December 2026',
 rgT:'Register Interest',rgS:'Tell the Council secretariat about your company. Fields marked * are required.',
 rgNote:'<b>Prototype:</b> this form is not yet connected. Nothing you enter is sent or stored.',
 rgP:'Purpose',rgP1:'Register interest',rgP2:'General enquiry',rgP3:'Feedback on this prototype',
@@ -843,7 +977,7 @@ g4:'ستعالج المنصة الكاملة البيانات الشخصية و�
 q5:'من يدير المنصة؟',a5q:'يديرها مجلس الأعمال الإماراتي اللبناني المشترك عبر أمانته العامة، وتعود قرارات القبول إلى لجنة التدقيق المشتركة التابعة له.',
 q6:'ماذا يحدث بعد تسجيل اهتمامي؟',a6q:'عند إطلاق المنصة، تتواصل معك الأمانة العامة لبدء طلب الانضمام. أما في هذا النموذج الأولي، فالنموذج غير متصل بعد.',
 ctaT2:'سجّل اهتمام شركتك',ctaS2:'عرّف الأمانة العامة للمجلس بشركتك وبما تبحث عنه، في أقل من دقيقة.',
-ver:'نموذج أولي، الإصدار 1.4 · 31 ديسمبر 2026',
+ver:'نموذج أولي، الإصدار 1.5 · 31 ديسمبر 2026',
 rgT:'تسجيل الاهتمام',rgS:'عرّف الأمانة العامة للمجلس بشركتك. الحقول المشار إليها بعلامة * إلزامية.',
 rgNote:'<b>نموذج أولي:</b> هذا النموذج غير متصل بعد، ولا يُرسَل أو يُحفَظ أيٌّ مما تُدخله.',
 rgP:'الغرض',rgP1:'تسجيل الاهتمام',rgP2:'استفسار عام',rgP3:'ملاحظات على هذا النموذج الأولي',
@@ -1056,7 +1190,7 @@ function startAnims(){
 
 /* =============== apply =============== */
 const STEPS=['apply','apply-verify','apply-agreement','apply-profile','apply-review'];
-function stepper(n){return `<ol class="stp">${['st1','st2','st3','st4','st5'].map((k,i)=>`<li class="${i<n?'d':i===n?'a':''}"><span>${i<n?ic('check'):i+1}</span>${t(k)}</li>`).join('')}</ol>`}
+function stepper(n){return `<ol class="stp" aria-label="${t('dbStep')} ${n+1} ${t('dbOf')} 5">${['st1','st2','st3','st4','st5'].map((k,i)=>`<li class="${i<n?'d':i===n?'a':''}" ${i===n?'aria-current="step"':''}><span>${i<n?ic('check'):i+1}</span><em>${t(k)}</em></li>`).join('')}</ol>`}
 function applyShell(n,body){return pubHead()+`<main id="main" tabindex="-1"><section class="apw"><div class="wrap"><div class="aph"><h1>${t('apT')}</h1>${stepper(n)}</div>${body}</div></section></main>`}
 function nav2(n){return `<div class="anv">${n?`<a class="btn ghost" href="#${STEPS[n-1]}">${ic('arrow-left','flip')} ${t('back')}</a>`:'<span></span>'}<a class="btn" href="#${n<4?STEPS[n+1]:'member'}">${n<4?t('cont'):t('enter')} ${ic('arrow-right','flip')}</a></div>`}
 function apply1(){
@@ -1094,8 +1228,8 @@ function mShell(cur,body,who='rana'){
  const nNew=Object.values(S.eoi).filter(v=>v==='new').length;const [ini,nm,org]=WHO[who]();
  return `<div class="ms"><aside class="sb" aria-label="${S.lang==='ar'?'التنقل في المنصة':'Platform navigation'}"><a class="sbb" href="#home"><span class="em"><img src="${IMG.emblem}" alt=""></span><span>${t('plat')}</span></a><nav>${MN.map(([h,i,k])=>`<a href="#${h}" class="${cur===h?'on':''}">${ic(i)}<span>${t(k)}</span>${h==='my-opportunities'&&nNew?`<em>${nNew}</em>`:''}</a>`).join('')}</nav><div class="sbf">${ic('shield-halved')} ${t('bVet')}</div></aside>
  <div class="mm"><header class="mt"><label class="sr">${ic('wand-magic-sparkles')}<input id="q" placeholder="${t('search')}" aria-label="${t('search')}"></label>${langBtn()}<button class="ib" aria-label="notifications" data-note="ntBell">${ic('bell')}${nNew?'<em></em>':''}</button><div class="mew"><button class="me" id="meBtn" aria-haspopup="menu" aria-expanded="false"><span class="lt av">${ini}</span><span class="mn"><b>${nm}</b><small>${org}</small></span>${ic('chevron-down','chev')}</button><div class="menu" role="menu"><div class="mh"><span class="lt av">${ini}</span><div><b>${nm}</b><small>${t('mAcct')}</small></div></div><a role="menuitem" href="#company-cedar" class="${cur==='company-cedar'?'on':''}">${ic('id-card')} ${t('mProf')}</a><a role="menuitem" href="#home">${ic('arrow-right-from-bracket','flip')} ${t('mOut')}</a></div></div></header><main class="mc" id="main" tabindex="-1">${body}</main></div>
- <button class="aib" id="aiOpen">${ic('wand-magic-sparkles')} ${t('aiA_T')}</button></div>`}
-const ph=(h,s,act='')=>`<div class="hh"><div><h1>${h}</h1>${s?`<p>${s}</p>`:''}</div>${act}</div><h2 class="vh">${S.lang==='ar'?'محتوى الصفحة':'Page content'}</h2>`;
+ <button class="aib" id="aiOpen" aria-label="${t('aiA_T')}">${ic('wand-magic-sparkles')}<span class="aibl">${t('aiA_T')}</span></button></div>`}
+const ph=(h,s,act='')=>{const p=h.split(' · ');if(p.length===2&&!h.includes('<'))h=`<span>${p[0]}</span><span class="h1s"><i aria-hidden="true">&nbsp;·&nbsp;</i>${p[1]}</span>`;return `<div class="hh"><div><h1>${h}</h1>${s?`<p>${s}</p>`:''}</div>${act}</div><h2 class="vh">${S.lang==='ar'?'محتوى الصفحة':'Page content'}</h2>`};
 function oppCard(o){
  const sent=S.sentOpp[o.id];
  return `<a class="card oc" href="#opportunity-${o.id}"><div class="oh"><span class="oid">OPP-27-${o.id}</span><span class="chip ${o.type==='inv'?'g':'dk'}">${ic(o.type==='inv'?'sack-dollar':'magnifying-glass')} ${t(o.type==='inv'?'tInvS':'tCap')}</span></div><div class="os">${flag(o.side)}<span>${sec(o.sector)}</span></div><h3>${L(o,'title')}</h3><p>${L(o,'sum')}</p><div class="of"><span class="chip g">${ic('circle-check')} ${t('reviewed')}</span><span>${L(o,'size')}</span><span>${o.n} ${t('ints')}</span></div>${sent?`<div class="sentb">${ic('paper-plane','flip')} ${t('sent')}</div>`:''}</a>`}
@@ -1115,7 +1249,7 @@ function directory(){
  <h2 class="vh">${S.lang==='ar'?'الشركات':'Companies'}</h2>${list.length?`<div class="dg">${list.map(coCard).join('')}</div>`:emptyState()}`)}
 function company(id){
  const c=co(id)||co('ghaf');const mine=c.id==='cedar';
- return mShell(mine?'company-cedar':'directory',`<div class="card cov"><div class="cvb" style="background:linear-gradient(120deg,${c.c},#313937)"></div><div class="cvi"><div class="lt" style="background:${c.c};width:96px;height:96px;font-size:40px;border:4px solid #fff;border-radius:18px">${L(c,'name')[0]}</div><div class="cvt"><h1>${L(c,'name')}</h1><div class="meta">${flag(c.side)} ${L(c,'city')} <i></i> ${ic(SEC[c.sector][2])} ${sec(c.sector)} <i></i> ${c.emp} ${S.lang==='ar'?'موظفًا':'employees'} <i></i> ${S.lang==='ar'?'تأسست':'Founded'} ${c.founded}</div><div class="tags">${[['shield-halved','bVet'],['wand-magic-sparkles','bAI'],['file-signature','bSig']].map(([i,k])=>`<span class="chip g">${ic(i)} ${t(k)}</span>`).join('')}</div></div><div class="cva">${mine?'':`<button class="btn" id="intro">${ic('handshake')} ${t('reqIntro')}</button><button class="btn ghost" data-note="ntSave">${ic('bookmark')} ${t('save')}</button>`}</div></div></div>
+ return mShell(mine?'company-cedar':'directory',`<div class="card cov"><div class="cvb" style="background:linear-gradient(120deg,${c.c},#313937)"></div><div class="cvi"><div class="lt" style="background:${c.c};width:96px;height:96px;font-size:40px;border:4px solid #fff;border-radius:18px">${L(c,'name')[0]}</div><div class="cvt"><h1>${L(c,'name')}</h1><div class="meta"><span class="mi">${flag(c.side)} ${L(c,'city')}</span><i></i><span class="mi">${ic(SEC[c.sector][2])} ${sec(c.sector)}</span><i></i><span class="mi">${c.emp} ${S.lang==='ar'?'موظفًا':'employees'}</span><i></i><span class="mi">${S.lang==='ar'?'تأسست':'Founded'} ${c.founded}</span></div><div class="tags">${[['shield-halved','bVet'],['wand-magic-sparkles','bAI'],['file-signature','bSig']].map(([i,k])=>`<span class="chip g">${ic(i)} ${t(k)}</span>`).join('')}</div></div><div class="cva">${mine?'':`<button class="btn" id="intro">${ic('handshake')} ${t('reqIntro')}</button><button class="btn ghost" data-note="ntSave">${ic('bookmark')} ${t('save')}</button>`}</div></div></div>
  <div class="cg2"><div class="card pad"><h2>${t('about')}</h2><p>${L(c,'desc')}</p><h3 class="sub">${t('products')}</h3><div class="tags">${(S.lang==='ar'?c.prods_ar:c.prods).map(x=>`<span class="chip">${x}</span>`).join('')}</div><h3 class="sub">${t('interests')}</h3><div class="tags">${(S.lang==='ar'?c.ints_ar:c.ints).map(x=>`<span class="chip g">${x}</span>`).join('')}</div></div>
   <div class="card pad"><h2>${t('contactT')}</h2>${[['globe',`<a href="#company-${c.id}">${c.web}</a>`],['envelope',`partnerships@${c.web}`],['phone',`<span dir="ltr">${c.side==='AE'?'+971 2 555 0142':'+961 8 555 014'}</span>`],['file-pdf',`${t('cprofile')} · PDF`]].map(([i,v])=>`<div class="ct">${ic(i)}<span>${v}</span></div>`).join('')}</div>
   <div class="card pad"><h2>${t('people')}</h2><div class="pg">${c.ppl.map(p=>`<div class="pp"><span class="lt" style="background:#e5ece4;color:${c.c};width:48px;height:48px;border-radius:50%">${p[0].split(' ').map(x=>x[0]).slice(0,2).join('')}</span><div><b>${p[0]}</b><small>${S.lang==='ar'?p[2]:p[1]}</small></div><button class="ib" aria-label="message" data-note="ntMsg">${ic('message')}</button></div>`).join('')}</div></div>
@@ -1133,7 +1267,7 @@ function opportunity(id){
  <h2 class="sub">${t('overview')}</h2><p>${L(o,'sum')}</p>
  <div class="aibx in"><b>${ic('wand-magic-sparkles')} ${t('aiSum')} <span class="chip ai">92% ${t('match')}</span></b><p class="small">${S.lang==='ar'?'تتطابق هذه الفرصة مع منتجاتك من الخضار المحمية ومع قدرتك على التوريد على مدار العام. يُتوقع أن يطلب صاحب الفرصة شهادات سلامة الغذاء وخطة للتوصيل المبرّد.':'This opportunity matches your greenhouse produce and year-round supply capacity. The owner is likely to ask for food-safety certificates and a cold-chain delivery plan.'}</p></div>
  ${sent?`<div class="sentb big2">${ic('paper-plane','flip')} ${t('sent')}</div>`:`<button class="btn" data-eoi="${o.type==='inv'?'eI':'eF'}">${ic('handshake')} ${t(o.type==='inv'?'eInv':'eFul')}</button>`}</div>
- <div class="col"><div class="card pad"><h2>${t('facts')}</h2><dl class="kf"><dt>${t('ticket')}</dt><dd>${L(o,'size')}</dd><dt>${t('loc')}</dt><dd>${L(o,'loc')}</dd><dt>${t('owner')}</dt><dd>${t(o.side==='AE'?'ownerAE':'ownerLB')}</dd><dt>${t('closes')}</dt><dd>${L(o,'cl')}</dd><dt>${t('ints')}</dt><dd>${o.n+(sent?1:0)}</dd></dl></div>
+ <div class="col"><div class="card pad"><h2>${t('facts')}</h2><dl class="kf"><dt>${t('ticket')}</dt><dd>${L(o,'size')}</dd><dt>${t('loc')}</dt><dd>${L(o,'loc')}</dd><dt>${t('owner')}</dt><dd>${t(o.side==='AE'?'ownerAE':'ownerLB')}</dd><dt>${t('closes')}</dt><dd>${L(o,'cl')}</dd><dt>${S.lang==='ar'?t('ints'):'Interests'}</dt><dd>${o.n+(sent?1:0)}</dd></dl></div>
  <div class="card pad"><h2>${ic('lock')} ${t('drT')}</h2><small class="muted">${t('drLock')}</small>${docs.map(([k,i])=>`<div class="ld">${ic(i)}<span>${t(k)}</span>${ic('lock')}</div>`).join('')}</div></div></div>`)}
 function mine(){
  const o=op('014');
@@ -1148,12 +1282,12 @@ function dataroom(){
  const f=F[S.folder]||F[0];const acc=S.eoi.ghaf==='accepted';
  return mShell('dataroom',ph(`${t('roomT')} · OPP-27-014`,`${ic('lock')} ${t('roomNote')}`)+`
  <div class="drg"><nav class="card fl2" aria-label="${S.lang==='ar'?'مجلدات غرفة البيانات':'Data room folders'}">${F.map(([k,d],i)=>`<button data-folder="${i}" class="${S.folder===i?'on':''}">${ic(i===S.folder?'folder-open':'folder')}<span>${t(k)}</span><small>${d.length||2}</small></button>`).join('')}</nav>
- <div class="card pad drm"><h2>${t(f[0])}</h2>${f[1].length?`<div class="tw" tabindex="0" role="region" aria-label="${S.lang==='ar'?'جدول قابل للتمرير':'Scrollable table'}"><table class="dt2"><thead><tr><th>${t('doc')}</th><th>${t('upd')}</th><th>${t('views')}</th></tr></thead><tbody>${f[1].map(r=>`<tr><td>${ic(r[0].endsWith('xlsx')?'file-lines':'file-pdf')} ${r[0]}</td><td>${dt(r[1])} 2027</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div>`:`<div class="qa"><div class="q"><b>Ghaf Food Security Investments</b><p>${S.lang==='ar'?'هل اتفاقيات الشراء الخليجية ملزمة أم مذكرات نوايا؟':'Are the Gulf offtake letters binding agreements or letters of intent?'}</p></div><div class="q a"><b>Cedar Fresh Produce</b><p>${S.lang==='ar'?'اثنتان ملزمتان لثلاث سنوات، والثالثة خطاب نوايا. أُضيفت النسخ إلى مجلد العمليات.':'Two are binding three-year agreements; the third is a letter of intent. Copies are in the Operations folder.'}</p></div></div>`}
+ <div class="card pad drm"><h2>${t(f[0])}</h2>${f[1].length?`<div class="tw" tabindex="0" role="region" aria-label="${S.lang==='ar'?'جدول قابل للتمرير':'Scrollable table'}"><table class="dt2"><thead><tr><th>${t('doc')}</th><th>${t('upd')}</th><th>${t('views')}</th></tr></thead><tbody>${f[1].map(r=>`<tr><td>${ic(r[0].endsWith('xlsx')?'file-lines':'file-pdf')} <span>${r[0]}</span></td><td data-l="${t('upd')}">${dt(r[1])} 2027</td><td data-l="${t('views')}">${r[2]}</td></tr>`).join('')}</tbody></table></div>`:`<div class="qa"><div class="q"><b>Ghaf Food Security Investments</b><p>${S.lang==='ar'?'هل اتفاقيات الشراء الخليجية ملزمة أم مذكرات نوايا؟':'Are the Gulf offtake letters binding agreements or letters of intent?'}</p></div><div class="q a"><b>Cedar Fresh Produce</b><p>${S.lang==='ar'?'اثنتان ملزمتان لثلاث سنوات، والثالثة خطاب نوايا. أُضيفت النسخ إلى مجلد العمليات.':'Two are binding three-year agreements; the third is a letter of intent. Copies are in the Operations folder.'}</p></div></div>`}
  <div class="aibx in"><b>${ic('wand-magic-sparkles')} ${t('askRoom')}</b><div class="sr2"><input class="input" id="askq" value="${S.lang==='ar'?'ما هو هامش الربح الإجمالي في 2025؟':'What was the gross margin in 2025?'}" aria-label="${t('askRoom')}"><button class="btn sm" aria-label="send" data-note="ntAsk">${ic('paper-plane','flip')}</button></div><p class="small">${S.lang==='ar'?'بلغ هامش الربح الإجمالي 31% في 2025 مقارنة بـ 28% في 2024 (البيانات المالية 2023–2025، صفحة 6).':'Gross margin was 31% in 2025, up from 28% in 2024 (Financial statements 2023–2025, page 6).'}</p></div></div>
  <div class="col"><div class="card pad"><h2>${t('access')}</h2>${[['cedar',1],['ghaf',acc]].map(([id,ok])=>{const c=co(id);return `<div class="acc ${ok?'':'off'}"><div class="lt" style="background:${c.c};width:36px;height:36px">${L(c,'name')[0]}</div><div><b>${L(c,'name')}</b><small>${flag(c.side)} ${id==='cedar'?(S.lang==='ar'?'المالك':'Owner'):(ok?(S.lang==='ar'?'مُنح الوصول · 15 يناير':'Access granted · 15 Jan'):t('drLock'))}</small></div></div>`}).join('')}</div>
  <div class="card pad"><h2>${t('activity')}</h2><ul class="alog">${(S.lang==='ar'?['غاف · فتحت خطة الأعمال 2027–2031','غاف · طرحت سؤالًا','سيدار · رفعت رسائل الشراء الخليجية','غاف · مُنحت الوصول']:['Ghaf · opened Business plan 2027–2031','Ghaf · asked a question','Cedar · uploaded Gulf offtake letters','Ghaf · access granted']).map((x,i)=>`<li><span>${(S.lang==='ar'?['10:42','10:15','09:30','أمس']:['10:42','10:15','09:30','Yesterday'])[i]}</span>${x}</li>`).join('')}</ul></div></div></div>`)}
 function events(){
- const kp=[['USD 4.2bn',S.lang==='ar'?'التجارة غير النفطية الثنائية في 2025، بزيادة 35.6% عن 2024':'Bilateral non-oil trade in 2025, up 35.6% on 2024'],[t('n2v'),t('n2')],[t('n3v'),t('n3')]];
+ const kp=[[S.lang==='ar'?'4.2 مليار دولار':'USD 4.2bn',S.lang==='ar'?'التجارة غير النفطية الثنائية في 2025، بزيادة 35.6% عن 2024':'Bilateral non-oil trade in 2025, up 35.6% on 2024'],[t('n2v'),t('n2')],[t('n3v'),t('n3')]];
  const gd=S.lang==='ar'?['تأسيس شركة في الإمارات: البر الرئيسي أم المنطقة الحرة؟','تأسيس شركة في لبنان: الخطوات والمدد الزمنية','الاستفادة من الاتفاقية الضريبية بين الإمارات ولبنان','شهادات المنشأ ومنطقة التجارة الحرة العربية الكبرى']:['Company Setup in the UAE: Mainland or Free Zone?','Company Setup in Lebanon: Steps and Timelines','Using the UAE–Lebanon Tax Agreement','Certificates of Origin and the Greater Arab Free Trade Area'];
  return mShell('events',ph(t('evPT'),t('evPS'))+`<div class="g2e"><div class="card pad"><h2 class="h2i">${ic('ticket')} ${t('inviteOnly')}</h2>${EV.filter(e=>e.inv).map((e,i)=>`<div class="evr lgr"><div class="dt"><b>${e.d}</b><span>${L(e,'m')}</span></div><div><b>${L(e,'t')}</b><small>${ic('location-dot')} ${L(e,'p')}</small></div><button class="btn sm ${S.rsvp['i'+i]?'ghost':''}" data-rsvp="i${i}">${S.rsvp['i'+i]?ic('check')+' '+t('going'):t('rsvp')}</button></div>`).join('')}</div>
  <div class="card pad"><h2 class="h2i">${ic('chart-line')} ${t('dataT')}</h2>${kp.map(([v,d])=>`<div class="kp"><b>${v}</b><span>${d}</span></div>`).join('')}<p class="tiny muted">${S.lang==='ar'?'المصدر: وزارة الخارجية الإماراتية؛ قاعدة بيانات الأمم المتحدة لتجارة السلع':'Source: UAE Ministry of Foreign Affairs; UN Comtrade'}</p></div>
@@ -1182,10 +1316,10 @@ function investor(){
  return mShell('',ph(t('ivT'),t('ivS'))+`<div class="hgrid"><div class="card pad span2"><h2>${t('ivEoi')}</h2><div class="ivr"><span class="oid">OPP-27-014</span><b>${L(op('014'),'title')}</b><span class="chip ${acc?'g':''}">${acc?ic('lock-open')+' '+t('ivAcc'):ic('hourglass-half')+' '+t('ivWait')}</span>${acc?`<a class="btn sm" href="#dataroom">${ic('folder-open')} ${t('ivOpen')}</a>`:''}</div></div>
  <div class="card pad"><h2>${t('ivOpp')}</h2><p class="ivo">${t('ivOppT')}</p><span class="chip g">${ic('circle-check')} ${t('ivOppS')}</span></div>
  <div class="card pad span2"><h2>${t('ivRec')}</h2><div class="rg">${rec.map(c=>`<a class="rc" href="#company-${c.id}"><div class="lt" style="background:${c.c};width:44px;height:44px">${L(c,'name')[0]}</div><div><b>${L(c,'name')}</b><small>${flag(c.side)} ${sec(c.sector)}</small></div>${c.m?`<span class="chip ai">${ic('wand-magic-sparkles')} ${c.m}% ${t('match')}</span>`:''}</a>`).join('')}</div></div></div>`,'ghaf')}
-const QUEUE=[{n:'Phoenicia Packaging',side:'LB',sector:'mfg',ok:1,rec:'A'},{n:'Dune Logistics',side:'AE',sector:'trans',ok:0,rec:'I'},{n:'Byblos Digital Labs',side:'LB',sector:'ict',ok:1,rec:'A'}];
+const QUEUE=[{n:'Phoenicia Packaging',na:'فينيقيا للتغليف',side:'LB',sector:'mfg',ok:1,rec:'A'},{n:'Dune Logistics',na:'ديون للخدمات اللوجستية',side:'AE',sector:'trans',ok:0,rec:'I'},{n:'Byblos Digital Labs',na:'جبيل للمختبرات الرقمية',side:'LB',sector:'ict',ok:1,rec:'A'}];
 function committee(){
  const secName=k=>SEC[k]?sec(k):k;
- return mShell('',ph(t('cmT'),t('cmS'))+`<div class="card pad"><div class="tw" tabindex="0" role="region" aria-label="${S.lang==='ar'?'جدول قابل للتمرير':'Scrollable table'}"><table class="dt2 cq"><thead><tr><th>${t('cmApp')}</th><th>${t('cmChecks')}</th><th>${t('cmRec')}</th><th>${t('cmDec')}</th></tr></thead><tbody>${QUEUE.map((q,i)=>{const d=S.cm[i];return `<tr><td><b>${q.n}</b><small>${flag(q.side)} ${secName(q.sector)}</small></td><td>${q.ok?`<span class="chip g">${ic('circle-check')} ${t('cmOk')}</span>`:`<span class="chip red">${ic('triangle-exclamation')} ${t('cmLic')}</span>`}</td><td>${t(q.rec==='A'?'cmRecA':'cmRecI')}</td><td>${d?`<span class="chip ${d==='A'?'g':d==='D'?'red':''}">${t('st'+d)}</span>`:`<div class="cqa"><button class="btn sm" data-cm="${i}:A">${t('cmApprove')}</button><button class="btn sm ghost" data-cm="${i}:I">${t('cmInfo')}</button><button class="btn sm red" data-cm="${i}:D">${t('decline')}</button></div>`}</td></tr>`}).join('')}</tbody></table></div><p class="note">${ic('circle-info')}<span>${t('cmNote')}</span></p></div>`,'com')}
+ return mShell('',ph(t('cmT'),t('cmS'))+`<div class="card pad"><div class="tw" tabindex="0" role="region" aria-label="${S.lang==='ar'?'جدول قابل للتمرير':'Scrollable table'}"><table class="dt2 cq"><thead><tr><th>${t('cmApp')}</th><th>${t('cmChecks')}</th><th>${t('cmRec')}</th><th>${t('cmDec')}</th></tr></thead><tbody>${QUEUE.map((q,i)=>{const d=S.cm[i];return `<tr><td><b>${S.lang==='ar'?q.na:q.n}</b><small>${flag(q.side)} ${secName(q.sector)}</small></td><td data-l="${t('cmChecks')}">${q.ok?`<span class="chip g">${ic('circle-check')} ${t('cmOk')}</span>`:`<span class="chip red">${ic('triangle-exclamation')} ${t('cmLic')}</span>`}</td><td data-l="${t('cmRec')}">${t(q.rec==='A'?'cmRecA':'cmRecI')}</td><td data-l="${t('cmDec')}">${d?`<span class="chip ${d==='A'?'g':d==='D'?'red':''}">${t('st'+d)}</span>`:`<div class="cqa"><button class="btn sm" data-cm="${i}:A">${t('cmApprove')}</button><button class="btn sm ghost" data-cm="${i}:I">${t('cmInfo')}</button><button class="btn sm red" data-cm="${i}:D">${t('decline')}</button></div>`}</td></tr>`}).join('')}</tbody></table></div><p class="note">${ic('circle-info')}<span>${t('cmNote')}</span></p></div>`,'com')}
 function register(){
  const f=(id,k,type='text',req=1,ac='')=>`<div class="field"><label for="${id}">${t(k)}${req?' *':''}</label><input class="input" id="${id}" name="${id}" type="${type}" ${req?'required':''} ${ac?`autocomplete="${ac}"`:''}><small class="err" id="${id}-e"></small></div>`;
  return pubHead()+`<main id="main" tabindex="-1" class="lpg"><div class="wrap narrow"><a class="lk back" href="#home">${ic('arrow-left','flip')} ${t('backHome')}</a><div class="card pad lg"><h1>${t('rgT')}</h1><p class="muted">${t('rgS')}</p><p class="note pnote">${ic('circle-info')}<span>${t('rgNote')}</span></p>
@@ -1202,13 +1336,14 @@ function demoBar(h){
  const ti=TOUR.indexOf(h),on=S.tour!==null,view=h==='investor'?'inv':h==='committee'?'com':'mem';
  const cap=ti>=0?t('tc')[ti].replace('{build}',t('build')).replace('{sign}',t('signBtn')):'';
  const tour=on?(ti>=0?`<div class="dbt"><span class="dbs">${t('dbStep')} ${ti+1} ${t('dbOf')} ${TOUR.length}</span><span class="dbc">${cap}</span><span class="dbn">${ti>0?`<button class="btn sm ghost" data-tour="${ti-1}">${ic('arrow-left','flip')} ${t('dbPrev')}</button>`:''}<button class="btn sm" data-tour="${ti+1}">${ti<TOUR.length-1?t('dbNext'):t('dbDone')} ${ic('arrow-right','flip')}</button></span></div>`:`<div class="dbt"><span class="dbc">${S.tour>=TOUR.length?t('tourEnd'):''}</span><span class="dbn">${S.tour<TOUR.length?`<button class="btn sm" data-tour="${S.tour}">${t('dbResume')} ${ic('arrow-right','flip')}</button>`:''}</span></div>`):'';
- return `<div class="dbar" role="region" aria-label="${t('dbIll')}"><div class="dbr"><span class="exb">${ic('circle-info')} ${t('dbIll')}</span><div class="seg dbv" role="group" aria-label="${t('dbView')}">${[['mem','vMem','member'],['inv','vInv','investor'],['com','vCom','committee']].map(([v,k,r])=>`<a href="#${r}" class="${view===v?'on':''}" ${view===v?'aria-current="page"':''}>${t(k)}</a>`).join('')}</div><span class="dba">${on?'':`<button class="btn sm ghost" data-tour="0">${ic('play')} ${t('dbTour')}</button>`}<button class="btn sm ghost dbi" data-reset aria-label="${t('dbReset')}">${ic('rotate-left')} <span>${t('dbReset')}</span></button><a class="btn sm ghost dbi" href="#home" data-exit aria-label="${t('dbExit')}">${ic('xmark')} <span>${t('dbExit')}</span></a></span></div>${tour}</div>`}
+ return `<div class="dbar" role="region" aria-label="${t('dbIll')}"><div class="dbr"><span class="exb">${ic('circle-info')} <span class="dbl">${t('dbIll')}</span><span class="dbsh">${S.lang==='ar'?'عرض توضيحي':'Illustrative demo'}</span></span><div class="seg dbv" role="group" aria-label="${t('dbView')}">${[['mem','vMem','member'],['inv','vInv','investor'],['com','vCom','committee']].map(([v,k,r])=>`<a href="#${r}" class="${view===v?'on':''}" ${view===v?'aria-current="page"':''}>${t(k).split(' · ').map((x,j)=>j?`<span class="vc">&nbsp;· ${x}</span>`:x).join('')}</a>`).join('')}</div><span class="dba">${on?'':`<button class="btn sm ghost dbt0" data-tour="0" aria-label="${t('dbTour')}">${ic('play')} <span class="dbtl">${t('dbTour')}</span><span class="tsh">${S.lang==='ar'?'الجولة':'Tour'}</span></button>`}<button class="btn sm ghost dbi" data-reset aria-label="${t('dbReset')}">${ic('rotate-left')} <span>${t('dbReset')}</span></button><a class="btn sm ghost dbi" href="#home" data-exit aria-label="${t('dbExit')}">${ic('xmark')} <span>${t('dbExit')}</span></a></span></div>${tour}</div>`}
 function demoModal(){const m=modal(`<div class="row"><h2>${t('dmT')}</h2><button class="ib" data-close aria-label="${t('closeM')}" style="margin-inline-start:auto">${ic('xmark')}</button></div><p>${t('dmS')}</p><div class="ma dmb"><button class="btn ghost" data-free>${t('dmFree')}</button><button class="btn" data-start>${ic('play')} ${t('dmTour')}</button></div>`);
  m.querySelector('[data-start]').onclick=()=>{m.remove();S.tour=0;saveDemo();location.hash=TOUR[0]};m.querySelector('[data-free]').onclick=()=>{m.remove();S.tour=null;saveDemo();location.hash='member'};m.querySelector('[data-start]').focus()}
 
 /* =============== router & events =============== */
 let VIEW='';
 function render(){
+ document.querySelectorAll('.modal-bg').forEach(m=>m.remove());document.body.classList.remove('mopen');
  let h=location.hash.slice(1)||'home';
  document.documentElement.dir=S.lang==='ar'?'rtl':'ltr';document.documentElement.lang=S.lang;
  const R={apply:apply1,'apply-verify':apply2,'apply-agreement':apply3,'apply-profile':apply4,'apply-review':apply5,member:home,directory,opportunities,'my-opportunities':mine,dataroom,events,gateway,concierge,investor,committee,register,terms:()=>legal('terms'),privacy:()=>legal('privacy')};
@@ -1219,7 +1354,7 @@ function render(){
  if(TOUR.includes(h)&&S.tour!==null)S.tour=TOUR.indexOf(h);
  if(h==='dataroom'&&S.tour!==null&&S.eoi.ghaf!=='accepted')S.eoi.ghaf='accepted';
  app.innerHTML=(demo?demoBar(h):`<section class="proto" aria-label="${S.lang==='ar'?'تنبيه النموذج الأولي':'Prototype notice'}"><span class="prl">${t('proto')}</span><span class="prs">${t('protoS')}</span></section>`)+html;
- saveDemo();startAnims();spy();
+ saveDemo();startAnims();spy();const sbn=document.querySelector('.sb nav');const sba=sbn&&sbn.querySelector('a.on');if(sba&&sbn.scrollWidth>sbn.clientWidth){const r=sba.getBoundingClientRect(),q=sbn.getBoundingClientRect();sbn.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)}
  if(h==='demo')demoModal();
  if(h.startsWith('s-'))requestAnimationFrame(()=>document.getElementById(h)?.scrollIntoView());
 }
