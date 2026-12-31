@@ -1,5 +1,8 @@
 # Joint UAE–Lebanon Business Council · Business Platform (concept prototype)
 
-A clickable, bilingual (Arabic and English) concept prototype of the Council's members' business platform, prepared for review. All companies, people and figures shown are sample data.
+A clickable, bilingual (Arabic and English) concept prototype of the Council's members' business platform, prepared for review. Companies, people and opportunities are sample data; the market figures on the home page link to their sources.
 
-Live page: https://rabihchaar-ship-it.github.io/joint-business-platform/
+- English: https://rabihchaar-ship-it.github.io/joint-business-platform/
+- Arabic: https://rabihchaar-ship-it.github.io/joint-business-platform/ar/
+
+Version 1.4 · 31 December 2026
