@@ -120,7 +120,23 @@ textarea.input{min-height:96px;resize:vertical}
 .lede{font-size:20px;line-height:1.6;color:var(--tx);max-width:620px;margin:0}
 .hbt{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
 .trust{display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:center;list-style:none;padding:0;margin:0;font-size:14px;font-weight:600;color:var(--mu)}.trust li{display:flex;gap:8px;align-items:center}.trust svg{color:var(--g)}
-.hfilm{position:relative;margin:56px auto 80px;max-width:1040px}
+
+/* v1.6 fine-tuning */
+.drm{container-type:inline-size}
+@container (max-width:520px){
+ .drm .tw{overflow:visible}
+ .drm .dt2 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .drm .dt2,.drm .dt2 tbody{display:block}
+ .drm .dt2 tr{display:grid;grid-template-columns:auto auto 1fr;column-gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+ .drm .dt2 td{border:0;padding:0;white-space:normal;font-size:13px;color:var(--mu)}
+ .drm .dt2 td:first-child{grid-column:1/-1;display:flex;gap:6px;align-items:flex-start;font-size:15px;color:var(--ink);font-weight:600;margin-bottom:4px;overflow-wrap:anywhere}
+ .drm .dt2 td:first-child svg{margin-top:3px;flex:none}
+ .drm .dt2 td[data-l]::before{content:attr(data-l) " · ";color:var(--mu);font-weight:600}
+}
+@media(orientation:landscape) and (max-height:520px){.hero{padding-top:28px}.hero h1{font-size:clamp(30px,5vw,44px)}.hcen{gap:14px}.hero .lede{font-size:16px;line-height:1.5}.hero .hfilm{margin:32px auto 40px}}
+[dir=rtl] .dt{line-height:1.3}[dir=rtl] .hh h1{row-gap:4px}[dir=rtl] .fit{line-height:1.35}
+.token small{font-size:12px}
+.hfilm{position:relative;margin:56px auto 80px;max-width:min(1040px,calc((100svh - 130px) * 16 / 9))}
 .hfv{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#f3f6f2;border:1px solid rgba(21,33,26,.08);box-shadow:0 50px 100px -30px rgba(21,45,26,.35),0 30px 60px -30px rgba(21,45,26,.25)}
 .hfv video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;background:#f3f6f2}
 .hfv.on video{object-fit:contain;background:#000}
@@ -130,9 +146,11 @@ textarea.input{min-height:96px;resize:vertical}
 .hfplay:hover .hfbtn{transform:translateY(-2px);background:var(--g2)}
 .hfbtn .hfpi{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--g)}
 .hfbtn .hfpi svg{width:16px;height:16px;margin-left:3px}
-.hfbtn small{font-size:14px;font-weight:600;opacity:.85}
+.hfbtn small{font-size:14px;font-weight:600}
 .hfv.on .hfplay{display:none}
-@media(max-width:760px){.hfilm{margin:36px auto 48px}.hfv{border-radius:16px}.hfplay{padding-bottom:4%}.hfbtn{font-size:14px;gap:8px;padding:4px 14px 4px 4px}.hfbtn .hfpi{width:30px;height:30px}.hfbtn .hfpi svg{width:12px;height:12px}.hfbtn small{display:none}}
+@media(max-width:760px){.hfilm{margin:36px auto 48px}.hfv{border-radius:16px}}
+.hfv{container-type:inline-size}
+@container (max-width:640px){.hfplay{padding-bottom:4%}.hfbtn{font-size:14px;gap:8px;padding:4px 14px 4px 4px}.hfbtn .hfpi{width:30px;height:30px}.hfbtn .hfpi svg{width:12px;height:12px}.hfbtn small{display:none}}
 .hvx{position:relative;margin:72px auto 0;max-width:1080px}
 .hwin{position:relative;background:#fff;border:1px solid rgba(21,33,26,.08);border-radius:24px 24px 0 0;border-bottom:0;box-shadow:0 -2px 0 rgba(255,255,255,.6) inset,0 50px 100px -30px rgba(21,45,26,.35),0 30px 60px -30px rgba(21,45,26,.25);overflow:hidden}
 .wbar{display:flex;align-items:center;gap:7px;padding:13px 18px;background:#f7f9f6;border-bottom:1px solid var(--line)}.wbar i{width:11px;height:11px;border-radius:50%;background:#e3e7e2}.wbar i:nth-child(1){background:#ec8d8d}.wbar i:nth-child(2){background:#f0cd7c}.wbar i:nth-child(3){background:#9cc79a}.wbar span{margin-inline-start:14px;font-size:13px;font-weight:600;color:var(--mu)}.exb{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:#7a5410;background:#fbf1d9;border:1px solid #efd9a3;border-radius:999px;padding:4px 11px;white-space:nowrap}.exb svg{color:#b07b14}
@@ -221,9 +239,9 @@ textarea.input{min-height:96px;resize:vertical}
 /* matchmaking explainer */
 .mmx{max-width:1040px;margin:0 auto}
 .track{position:relative;padding-top:86px}
-.token{position:absolute;top:0;inset-inline-start:calc(100% / 14 + (100% - 100% / 7) * var(--p,0) / 6);transform:translateX(-50%);transition:inset-inline-start .8s cubic-bezier(.6,.05,.3,1);display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 14px;box-shadow:0 20px 36px -20px rgba(21,45,26,.45);white-space:nowrap;font-size:13px;z-index:3}
-[dir=rtl] .token{transform:translateX(50%)}
-.token::after{content:'';position:absolute;bottom:-7px;inset-inline-start:50%;width:12px;height:12px;background:#fff;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);transform:translateX(-50%) rotate(45deg)}
+.token{position:absolute;top:0;inset-inline-start:calc(100% / 14 + (100% - 100% / 7) * var(--p,0) / 6);transform:translateX(calc(-1 * (24px + var(--p,0) / 6 * (100% - 48px))));transition:inset-inline-start .8s cubic-bezier(.6,.05,.3,1),transform .8s cubic-bezier(.6,.05,.3,1);display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 14px;box-shadow:0 20px 36px -20px rgba(21,45,26,.45);white-space:nowrap;font-size:13px;z-index:3}
+[dir=rtl] .token{transform:translateX(calc(24px + var(--p,0) / 6 * (100% - 48px)))}
+.token::after{content:'';position:absolute;bottom:-7px;inset-inline-start:calc(24px + var(--p,0) / 6 * (100% - 48px));transition:inset-inline-start .8s cubic-bezier(.6,.05,.3,1);width:12px;height:12px;background:#fff;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);transform:translateX(-50%) rotate(45deg)} [dir=rtl] .token::after{transform:translateX(50%) rotate(45deg)}
 .token b{color:var(--ink)}.token small{color:var(--mu)}
 .mrail{--cy:30px}.mrail li button{display:grid;justify-items:center;gap:12px;border:0;background:none;padding:0;width:100%}
 .mrail li button>span{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#fff;border:2px solid var(--line2);color:var(--mu2);font-size:20px;transition:all .4s}
@@ -978,7 +996,7 @@ g4:'The full platform will process personal data under the UAE’s Federal Decre
 q5:'Who runs the platform?',a5q:'The Joint UAE–Lebanon Business Council, through its secretariat. Admission decisions rest with its joint vetting committee.',
 q6:'What happens after I register interest?',a6q:'Once the platform opens, the secretariat contacts you to start your application. In this prototype, the form is not yet connected.',
 ctaT2:'Register Your Company’s Interest',ctaS2:'Tell the Council secretariat about your company and what it seeks. It takes under a minute.',
-ver:'Concept prototype v1.5 · 1 January 2027',
+ver:'Concept prototype v1.6 · 1 January 2027',
 rgT:'Register Interest',rgS:'Tell the Council secretariat about your company. Fields marked * are required.',
 rgNote:'<b>Prototype:</b> this form is not yet connected. Nothing you enter is sent or stored.',
 rgP:'Purpose',rgP1:'Register interest',rgP2:'General enquiry',rgP3:'Feedback on this prototype',
@@ -1027,7 +1045,7 @@ g4:'ستعالج المنصة الكاملة البيانات الشخصية و�
 q5:'من يدير المنصة؟',a5q:'يديرها مجلس الأعمال الإماراتي اللبناني المشترك عبر أمانته العامة، وتعود قرارات القبول إلى لجنة التدقيق المشتركة التابعة له.',
 q6:'ماذا يحدث بعد تسجيل اهتمامي؟',a6q:'عند إطلاق المنصة، تتواصل معك الأمانة العامة لبدء طلب الانضمام. أما في هذا النموذج الأولي، فالنموذج غير متصل بعد.',
 ctaT2:'سجّل اهتمام شركتك',ctaS2:'عرّف الأمانة العامة للمجلس بشركتك وبما تبحث عنه، في أقل من دقيقة.',
-ver:'نموذج أولي، الإصدار 1.5 · 1 يناير 2027',
+ver:'نموذج أولي، الإصدار 1.6 · 1 يناير 2027',
 rgT:'تسجيل الاهتمام',rgS:'عرّف الأمانة العامة للمجلس بشركتك. الحقول المشار إليها بعلامة * إلزامية.',
 rgNote:'<b>نموذج أولي:</b> هذا النموذج غير متصل بعد، ولا يُرسَل أو يُحفَظ أيٌّ مما تُدخله.',
 rgP:'الغرض',rgP1:'تسجيل الاهتمام',rgP2:'استفسار عام',rgP3:'ملاحظات على هذا النموذج الأولي',
@@ -1155,7 +1173,7 @@ const gwName=g=>S.lang==='ar'?({'Chamber e-Services':'الخدمات الإلك�
 const app=document.getElementById('app');
 function toast(m){document.querySelector('.toast')?.remove();const d=document.createElement('div');d.className='toast';d.innerHTML=ic('circle-check')+'<span></span>';d.querySelector('span').textContent=m;document.body.append(d);setTimeout(()=>d.remove(),3600)}
 function setLang(l){S.lang=l;try{localStorage.setItem('jbp-lang',l)}catch(e){}render()}
-const logo=()=>`<a class="brand" href="#home" aria-label="${t('logoLbl')}"><img src="${IMG.emblem}" alt=""><span><b>${t('plat')}</b><small>${t('council')}</small></span></a>`;
+const logo=()=>`<a class="brand" href="#home" aria-label="${t('plat')} ${t('council')}${S.lang==='ar'?'، الصفحة الرئيسية':', home'}"><img src="${IMG.emblem}" alt=""><span><b>${t('plat')}</b> <small>${t('council')}</small></span></a>`;
 const langBtn=()=>`<button class="lang" data-lang>${ic('language')} ${t('lang')}</button>`;
 const NAVS=[['s-services','nServices'],['s-how','nHow'],['s-sides','nSides'],['s-trust','nTrust'],['s-faq','nFaq']];
 function pubHead(){return `<button class="skip" data-skip>${t('skip')}</button><header class="ph"><div class="wrap phi">${logo()}<nav class="pn" aria-label="${t('menu')}">${NAVS.map(([id,k])=>`<a href="#${id}" data-nav="${id}">${t(k)}</a>`).join('')}</nav><div class="pa">${langBtn()}<button class="btn ghost sm hdemo" data-demo>${t('tryDemo')}</button><a class="btn sm hreg" href="#register">${t('regInt')}</a><button class="mnb" data-menu aria-expanded="false" aria-controls="pmenu" aria-label="${t('menu')}">${ic('bars')}</button></div></div>
@@ -1173,7 +1191,7 @@ function mini(k){
 }
 function heroFilm(){
  const HAS={en:1,ar:0},lg=S.lang==='ar'&&HAS.ar?'ar':'en',base=/\/ar\/(index\.html)?$/.test(location.pathname)?'../media/':'media/';
- return `<figure class="hfilm" id="s-film"><div class="hfv"><video id="hfilmv" preload="none" playsinline poster="${base}wisal-film-${lg}.jpg" aria-label="${t('filmPlay')}"><source src="${base}wisal-film-${lg}.mp4" type="video/mp4"></video><button type="button" class="hfplay" data-film aria-label="${t('filmPlay')}"><span class="hfbtn"><span class="hfpi">${ic('play')}</span>${t('filmBtn')}<small>· ${t('filmD')}</small></span></button></div></figure>`}
+ return `<figure class="hfilm" id="s-film"><div class="hfv"><video id="hfilmv" preload="none" playsinline poster="${base}wisal-film-${lg}.jpg" aria-label="${t('filmPlay')}"><source src="${base}wisal-film-${lg}.mp4" type="video/mp4"></video><button type="button" class="hfplay" data-film><span class="hfbtn"><span class="hfpi">${ic('play')}</span>${t('filmBtn')}<small>· ${t('filmD')}</small></span></button></div></figure>`}
 function heroVisual(){
  const a=co('cedar'),b=co('ghaf');
  return `<div class="hvx" aria-hidden="true"><div class="hwin"><div class="wbar"><i></i><i></i><i></i><span>${t('hvBar')}</span><em class="exb">${ic('circle-info')} ${t('hvEx')}</em></div>
@@ -1305,7 +1323,7 @@ function company(id){
  return mShell(mine?'company-cedar':'directory',`<div class="card cov"><div class="cvb" style="background:linear-gradient(120deg,${c.c},#313937)"></div><div class="cvi"><div class="lt" style="background:${c.c};width:96px;height:96px;font-size:40px;border:4px solid #fff;border-radius:18px">${L(c,'name')[0]}</div><div class="cvt"><h1>${L(c,'name')}</h1><div class="meta"><span class="mi">${flag(c.side)} ${L(c,'city')}</span><i></i><span class="mi">${ic(SEC[c.sector][2])} ${sec(c.sector)}</span><i></i><span class="mi">${c.emp} ${S.lang==='ar'?'موظفًا':'employees'}</span><i></i><span class="mi">${S.lang==='ar'?'تأسست':'Founded'} ${c.founded}</span></div><div class="tags">${[['shield-halved','bVet'],['wand-magic-sparkles','bAI'],['file-signature','bSig']].map(([i,k])=>`<span class="chip g">${ic(i)} ${t(k)}</span>`).join('')}</div></div><div class="cva">${mine?'':`<button class="btn" id="intro">${ic('handshake')} ${t('reqIntro')}</button><button class="btn ghost" data-note="ntSave">${ic('bookmark')} ${t('save')}</button>`}</div></div></div>
  <div class="cg2"><div class="card pad"><h2>${t('about')}</h2><p>${L(c,'desc')}</p><h3 class="sub">${t('products')}</h3><div class="tags">${(S.lang==='ar'?c.prods_ar:c.prods).map(x=>`<span class="chip">${x}</span>`).join('')}</div><h3 class="sub">${t('interests')}</h3><div class="tags">${(S.lang==='ar'?c.ints_ar:c.ints).map(x=>`<span class="chip g">${x}</span>`).join('')}</div></div>
   <div class="card pad"><h2>${t('contactT')}</h2>${[['globe',`<a href="#company-${c.id}">${c.web}</a>`],['envelope',`partnerships@${c.web}`],['phone',`<span dir="ltr">${c.side==='AE'?'+971 2 555 0142':'+961 8 555 014'}</span>`],['file-pdf',`${t('cprofile')} · PDF`]].map(([i,v])=>`<div class="ct">${ic(i)}<span>${v}</span></div>`).join('')}</div>
-  <div class="card pad"><h2>${t('people')}</h2><div class="pg">${c.ppl.map(p=>`<div class="pp"><span class="lt" style="background:#e5ece4;color:${c.c};width:48px;height:48px;border-radius:50%">${p[0].split(' ').map(x=>x[0]).slice(0,2).join('')}</span><div><b>${p[0]}</b><small>${S.lang==='ar'?p[2]:p[1]}</small></div><button class="ib" aria-label="message" data-note="ntMsg">${ic('message')}</button></div>`).join('')}</div></div>
+  <div class="card pad"><h2>${t('people')}</h2><div class="pg">${c.ppl.map(p=>`<div class="pp"><span class="lt" style="background:#e5ece4;color:color-mix(in srgb,${c.c} 68%,#000);width:48px;height:48px;border-radius:50%">${p[0].split(' ').map(x=>x[0]).slice(0,2).join('')}</span><div><b>${p[0]}</b><small>${S.lang==='ar'?p[2]:p[1]}</small></div><button class="ib" aria-label="message" data-note="ntMsg">${ic('message')}</button></div>`).join('')}</div></div>
   ${mine?`<div class="card pad"><h2>${t('mineT')}</h2>${oppCard(op('014'))}</div>`:`<div class="card pad aibx"><h3>${ic('wand-magic-sparkles')} ${t('why')} <span class="chip ai">${c.m}%</span></h3><p class="small">${S.lang==='ar'?'اهتماماتها في الأغذية الزراعية وسلاسل التبريد تتطابق مع فرصتك OPP-27-014 ومع خطتك للتصدير إلى الخليج.':'Its interests in agri-food and cold-chain supply match your opportunity OPP-27-014 and your Gulf export plan.'}</p></div>`}</div>`)}
 function opportunities(){
  const list=OP.filter(o=>!o.own&&(S.oppTab==='all'||o.type===S.oppTab)&&(!S.oppSec||o.sector===S.oppSec));
@@ -1369,7 +1387,7 @@ function investor(){
  return mShell('',ph(t('ivT'),t('ivS'))+`<div class="hgrid"><div class="card pad span2"><h2>${t('ivEoi')}</h2><div class="ivr"><span class="oid">OPP-27-014</span><b>${L(op('014'),'title')}</b><span class="chip ${acc?'g':''}">${acc?ic('lock-open')+' '+t('ivAcc'):ic('hourglass-half')+' '+t('ivWait')}</span>${acc?`<a class="btn sm" href="#dataroom">${ic('folder-open')} ${t('ivOpen')}</a>`:''}</div></div>
  <div class="card pad"><h2>${t('ivOpp')}</h2><p class="ivo">${t('ivOppT')}</p><span class="chip g">${ic('circle-check')} ${t('ivOppS')}</span></div>
  <div class="card pad span2"><h2>${t('ivRec')}</h2><div class="rg">${rec.map(c=>`<a class="rc" href="#company-${c.id}"><div class="lt" style="background:${c.c};width:44px;height:44px">${L(c,'name')[0]}</div><div><b>${L(c,'name')}</b><small>${flag(c.side)} ${sec(c.sector)}</small></div>${c.m?`<span class="chip ai">${ic('wand-magic-sparkles')} ${c.m}% ${t('match')}</span>`:''}</a>`).join('')}</div></div></div>`,'ghaf')}
-const QUEUE=[{n:'Phoenicia Packaging',na:'فينيقيا للتغليف',side:'LB',sector:'mfg',ok:1,rec:'A'},{n:'Dune Logistics',na:'ديون للخدمات اللوجستية',side:'AE',sector:'trans',ok:0,rec:'I'},{n:'Byblos Digital Labs',na:'جبيل للمختبرات الرقمية',side:'LB',sector:'ict',ok:1,rec:'A'}];
+const QUEUE=[{n:'Batroun Paper Packaging',na:'البترون لتغليف الورق',side:'LB',sector:'mfg',ok:1,rec:'A'},{n:'Falaj Cold Chain',na:'فلج للتبريد والخدمات اللوجستية',side:'AE',sector:'trans',ok:0,rec:'I'},{n:'Tyre Software Studio',na:'استوديو صور للبرمجيات',side:'LB',sector:'ict',ok:1,rec:'A'}];
 function committee(){
  const secName=k=>SEC[k]?sec(k):k;
  return mShell('',ph(t('cmT'),t('cmS'))+`<div class="card pad"><div class="tw" tabindex="0" role="region" aria-label="${S.lang==='ar'?'جدول قابل للتمرير':'Scrollable table'}"><table class="dt2 cq"><thead><tr><th>${t('cmApp')}</th><th>${t('cmChecks')}</th><th>${t('cmRec')}</th><th>${t('cmDec')}</th></tr></thead><tbody>${QUEUE.map((q,i)=>{const d=S.cm[i];return `<tr><td><b>${S.lang==='ar'?q.na:q.n}</b><small>${flag(q.side)} ${secName(q.sector)}</small></td><td data-l="${t('cmChecks')}">${q.ok?`<span class="chip g">${ic('circle-check')} ${t('cmOk')}</span>`:`<span class="chip red">${ic('triangle-exclamation')} ${t('cmLic')}</span>`}</td><td data-l="${t('cmRec')}">${t(q.rec==='A'?'cmRecA':'cmRecI')}</td><td data-l="${t('cmDec')}">${d?`<span class="chip ${d==='A'?'g':d==='D'?'red':''}">${t('st'+d)}</span>`:`<div class="cqa"><button class="btn sm" data-cm="${i}:A">${t('cmApprove')}</button><button class="btn sm ghost" data-cm="${i}:I">${t('cmInfo')}</button><button class="btn sm red" data-cm="${i}:D">${t('decline')}</button></div>`}</td></tr>`}).join('')}</tbody></table></div><p class="note">${ic('circle-info')}<span>${t('cmNote')}</span></p></div>`,'com')}
@@ -1475,6 +1493,7 @@ render();
 <script>
 function playFilm(go){const v=document.getElementById('hfilmv');if(!v)return;if(go)document.getElementById('s-film').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});v.closest('.hfv').classList.add('on');v.controls=true;const p=v.play();if(p&&p.catch)p.catch(()=>{});v.focus({preventScroll:true})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-film]'))playFilm(false);else if(e.target.closest('[data-film-go]'))playFilm(true)});
+document.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const m=[...document.querySelectorAll('.modal-bg')].pop();if(!m)return;const f=[...m.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea,[tabindex]:not([tabindex="-1"])')].filter(x=>x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1],c=document.activeElement;if(!m.contains(c)){e.preventDefault();a.focus()}else if(e.shiftKey&&c===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&c===z){e.preventDefault();a.focus()}});
 </script>
 </body>
 </html>

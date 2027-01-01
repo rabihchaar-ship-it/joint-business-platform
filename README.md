@@ -7,4 +7,4 @@ A clickable, bilingual (Arabic and English) concept prototype, prepared for revi
 - English: https://rabihchaar-ship-it.github.io/joint-business-platform/
 - Arabic: https://rabihchaar-ship-it.github.io/joint-business-platform/ar/
 
-Version 1.5 · 1 January 2027
+Version 1.6 · 1 January 2027
