@@ -132,7 +132,7 @@ textarea.input{min-height:96px;resize:vertical}
 .hfbtn .hfpi svg{width:16px;height:16px;margin-left:3px}
 .hfbtn small{font-size:14px;font-weight:600;opacity:.85}
 .hfv.on .hfplay{display:none}
-@media(max-width:760px){.hfilm{margin:36px auto 48px}.hfv{border-radius:16px}.hfplay{padding-bottom:6%}.hfbtn{font-size:15px;gap:10px;padding:6px 16px 6px 6px}.hfbtn .hfpi{width:34px;height:34px}.hfbtn small{display:none}}
+@media(max-width:760px){.hfilm{margin:36px auto 48px}.hfv{border-radius:16px}.hfplay{padding-bottom:4%}.hfbtn{font-size:14px;gap:8px;padding:4px 14px 4px 4px}.hfbtn .hfpi{width:30px;height:30px}.hfbtn .hfpi svg{width:12px;height:12px}.hfbtn small{display:none}}
 .hvx{position:relative;margin:72px auto 0;max-width:1080px}
 .hwin{position:relative;background:#fff;border:1px solid rgba(21,33,26,.08);border-radius:24px 24px 0 0;border-bottom:0;box-shadow:0 -2px 0 rgba(255,255,255,.6) inset,0 50px 100px -30px rgba(21,45,26,.35),0 30px 60px -30px rgba(21,45,26,.25);overflow:hidden}
 .wbar{display:flex;align-items:center;gap:7px;padding:13px 18px;background:#f7f9f6;border-bottom:1px solid var(--line)}.wbar i{width:11px;height:11px;border-radius:50%;background:#e3e7e2}.wbar i:nth-child(1){background:#ec8d8d}.wbar i:nth-child(2){background:#f0cd7c}.wbar i:nth-child(3){background:#9cc79a}.wbar span{margin-inline-start:14px;font-size:13px;font-weight:600;color:var(--mu)}.exb{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:#7a5410;background:#fbf1d9;border:1px solid #efd9a3;border-radius:999px;padding:4px 11px;white-space:nowrap}.exb svg{color:#b07b14}
@@ -1172,7 +1172,7 @@ function mini(k){
  return `<div class="mv mcon"><span class="rm">RM</span><div><i></i><i></i></div><span class="chip red">${t('pilot')}</span></div>`;
 }
 function heroFilm(){
- const lg=S.lang==='ar'?'ar':'en',base=/\/ar\/(index\.html)?$/.test(location.pathname)?'../media/':'media/';
+ const HAS={en:1,ar:0},lg=S.lang==='ar'&&HAS.ar?'ar':'en',base=/\/ar\/(index\.html)?$/.test(location.pathname)?'../media/':'media/';
  return `<figure class="hfilm" id="s-film"><div class="hfv"><video id="hfilmv" preload="none" playsinline poster="${base}wisal-film-${lg}.jpg" aria-label="${t('filmPlay')}"><source src="${base}wisal-film-${lg}.mp4" type="video/mp4"></video><button type="button" class="hfplay" data-film aria-label="${t('filmPlay')}"><span class="hfbtn"><span class="hfpi">${ic('play')}</span>${t('filmBtn')}<small>· ${t('filmD')}</small></span></button></div></figure>`}
 function heroVisual(){
  const a=co('cedar'),b=co('ghaf');
