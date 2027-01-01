@@ -136,6 +136,12 @@ textarea.input{min-height:96px;resize:vertical}
 @media(orientation:landscape) and (max-height:520px){.hero{padding-top:28px}.hero h1{font-size:clamp(30px,5vw,44px)}.hcen{gap:14px}.hero .lede{font-size:16px;line-height:1.5}.hero .hfilm{margin:32px auto 40px}}
 [dir=rtl] .dt{line-height:1.3}[dir=rtl] .hh h1{row-gap:4px}[dir=rtl] .fit{line-height:1.35}
 .token small{font-size:12px}
+/* v1.7: equal card heights within each group; separator between joining and matchmaking */
+.bento,.gov4{grid-auto-rows:1fr}.gvk{align-content:start}
+.hsep{display:block;position:relative;overflow:visible;border:0;height:1px;max-width:1000px;margin:80px auto 72px;background:linear-gradient(90deg,transparent,#A7B5A4 16%,#A7B5A4 84%,transparent)}
+.hsep::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 0 6px #fff,0 0 0 7px #D5DED3;transform:translate(-50%,-50%)}
+.hsep+.subh{margin-top:0}
+@media(max-width:760px){.hsep{margin:56px auto 48px}}
 .hfilm{position:relative;margin:56px auto 80px;max-width:min(1040px,calc((100svh - 130px) * 16 / 9))}
 .hfv{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#f3f6f2;border:1px solid rgba(21,33,26,.08);box-shadow:0 50px 100px -30px rgba(21,45,26,.35),0 30px 60px -30px rgba(21,45,26,.25)}
 .hfv video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;background:#f3f6f2}
@@ -996,7 +1002,7 @@ g4:'The full platform will process personal data under the UAE’s Federal Decre
 q5:'Who runs the platform?',a5q:'The Joint UAE–Lebanon Business Council, through its secretariat. Admission decisions rest with its joint vetting committee.',
 q6:'What happens after I register interest?',a6q:'Once the platform opens, the secretariat contacts you to start your application. In this prototype, the form is not yet connected.',
 ctaT2:'Register Your Company’s Interest',ctaS2:'Tell the Council secretariat about your company and what it seeks. It takes under a minute.',
-ver:'Concept prototype v1.6 · 1 January 2027',
+ver:'Concept prototype v1.7 · 1 January 2027',
 rgT:'Register Interest',rgS:'Tell the Council secretariat about your company. Fields marked * are required.',
 rgNote:'<b>Prototype:</b> this form is not yet connected. Nothing you enter is sent or stored.',
 rgP:'Purpose',rgP1:'Register interest',rgP2:'General enquiry',rgP3:'Feedback on this prototype',
@@ -1045,7 +1051,7 @@ g4:'ستعالج المنصة الكاملة البيانات الشخصية و�
 q5:'من يدير المنصة؟',a5q:'يديرها مجلس الأعمال الإماراتي اللبناني المشترك عبر أمانته العامة، وتعود قرارات القبول إلى لجنة التدقيق المشتركة التابعة له.',
 q6:'ماذا يحدث بعد تسجيل اهتمامي؟',a6q:'عند إطلاق المنصة، تتواصل معك الأمانة العامة لبدء طلب الانضمام. أما في هذا النموذج الأولي، فالنموذج غير متصل بعد.',
 ctaT2:'سجّل اهتمام شركتك',ctaS2:'عرّف الأمانة العامة للمجلس بشركتك وبما تبحث عنه، في أقل من دقيقة.',
-ver:'نموذج أولي، الإصدار 1.6 · 1 يناير 2027',
+ver:'نموذج أولي، الإصدار 1.7 · 1 يناير 2027',
 rgT:'تسجيل الاهتمام',rgS:'عرّف الأمانة العامة للمجلس بشركتك. الحقول المشار إليها بعلامة * إلزامية.',
 rgNote:'<b>نموذج أولي:</b> هذا النموذج غير متصل بعد، ولا يُرسَل أو يُحفَظ أيٌّ مما تُدخله.',
 rgP:'الغرض',rgP1:'تسجيل الاهتمام',rgP2:'استفسار عام',rgP3:'ملاحظات على هذا النموذج الأولي',
@@ -1217,7 +1223,7 @@ function landing(){
  const mm=[['pen-to-square','k1',0],['user-check','k2',1],['eye','k3',0],['paper-plane','k4',0],['scale-balanced','k5',1],['folder-open','k6',0],['handshake','k7',0]];
  const ben=[['AE','b1'],['LB','b2']];
  const nums=[['n1','mofa'],['n2','te'],['n3','mofa']];
- const g1=S.lang==='ar'?`تأسس المجلس بموجب اتفاقية بين ${t('fedAE')} و${t('fedLB')}، وُقّعت في بيروت في أغسطس 2026.`:`The Council was established by an agreement between the ${t('fedAE')} and the ${t('fedLB')}, signed in Beirut in August 2026.`;
+ const g1=S.lang==='ar'?`تأسّس المجلس بموجب اتفاقية بين اتحادَي غرف التجارة في البلدين، وُقّعت في بيروت في أغسطس 2026.`:`The Council was established by an agreement between the two countries’ chamber federations, signed in Beirut in August 2026.`;
  const gov=[['landmark','g1T',g1],['shield-halved','g2T',t('g2')],['lock','g3T',t('g3')],['scale-balanced','g4T',t('g4')]];
  const ext=ic('arrow-up-right-from-square','flip');
  return pubHead()+`<main id="main" tabindex="-1">
@@ -1232,7 +1238,7 @@ function landing(){
 <h3 class="subh">${t('hwJ')}</h3><div class="mbx" id="mb"><ol class="msteps">${mem.map((k,n)=>`<li><button data-ms="${n}"><span class="mn2">${n+1}</span><span class="mt2"><b>${t(k)}</b><small>${t(k+'s')}</small></span><span class="pbar"><i></i></span></button></li>`).join('')}</ol>
 <div class="screen"><div class="wbar"><i></i><i></i><i></i><span>${t('apT')}</span><em class="exb">${ic('circle-info')} ${t('hvEx')}</em></div><div class="scenes">${scenes()}</div></div></div>
 <div class="reqs"><b>${t('reqT')}</b>${['rq1','rq2','rq3','rq4'].map(k=>`<span>${ic('circle-check')} ${t(k)}</span>`).join('')}</div>
-<h3 class="subh">${t('hwM')}</h3><p class="mex"><span class="exb">${ic('circle-info')} ${t('hvEx')}</span><small>${t('tokS')}</small></p><div class="mmx" id="mm"><div class="track"><div class="token"><span>${flag('LB')}</span><b>${t('hvEx')}</b><small>${t('tokS')}</small></div><ol class="rail mrail" style="--n:7">${mm.map(([i,k,h],n)=>`<li class="${h?'hum':''}"><button data-mm="${n}" aria-label="${t(k)}"><span>${ic(i)}</span><small>${t(k)}</small></button></li>`).join('')}</ol></div>
+<hr class="hsep"><h3 class="subh">${t('hwM')}</h3><p class="mex"><span class="exb">${ic('circle-info')} ${t('hvEx')}</span><small>${t('tokS')}</small></p><div class="mmx" id="mm"><div class="track"><div class="token"><span>${flag('LB')}</span><b>${t('hvEx')}</b><small>${t('tokS')}</small></div><ol class="rail mrail" style="--n:7">${mm.map(([i,k,h],n)=>`<li class="${h?'hum':''}"><button data-mm="${n}" aria-label="${t(k)}"><span>${ic(i)}</span><small>${t(k)}</small></button></li>`).join('')}</ol></div>
 <div class="mpanel">${mm.map(([i,k,h],n)=>`<div class="mp" data-mp="${n}"><span class="mpn">${n+1}/7</span><h4>${t(k)}</h4><span class="chip ${h?'dk':'g'}">${h?ic('user-check')+' ':''}${t(k+'a')}${h?' · '+t('human'):''}</span><p>${t(k+'d')}</p></div>`).join('')}</div></div>
 <div class="decide lt"><span>${ic('user-check')} ${t('pdT')}</span>${['pd1','pd2','pd3'].map(k=>`<em>${t(k)}</em>`).join('')}</div></div></section>
 <section class="sec soft" id="s-sides"><div class="wrap"><div class="shc"><span class="pill">${t('nSides')}</span><h2>${t('bnT2')}</h2><p>${t('bnS')}</p></div>
