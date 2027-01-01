@@ -449,7 +449,7 @@ body.mopen{overflow:hidden}
 
 /* v1.4 layout pass */
 .brand{flex:none}.pn a{padding:9px 10px}.ph .pa{margin-inline-start:auto}
-@media(max-width:1519px){.pn{display:none}.mnb{display:grid}}.pa .btn,.pa .lang{flex:none;white-space:nowrap}
+@media(max-width:1100px){.pn{display:none}.mnb{display:grid}}.pa .btn,.pa .lang{flex:none;white-space:nowrap}
 .dbar~.ph .hdemo{display:none}
 .proto .prs{display:none}
 .initb>span{flex-basis:100%;text-align:center}
@@ -620,6 +620,22 @@ body.mopen{overflow:hidden}
 }
 
 .lst .lt{width:40px;height:40px;border-radius:12px;font-size:17px}
+
+.ph .wrap{max-width:1360px}
+.pn a{flex:none;white-space:nowrap}
+.navc .pn{display:none}.navc .mnb{display:grid}
+
+/* member area between tablet and wide desktop */
+@media(min-width:961px) and (max-width:1240px){
+ .hgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense}.hgrid .span2{grid-column:1/-1}
+ .mc .g2,.g2e,.cg2{grid-template-columns:minmax(0,1fr)}
+ .cvi{flex-direction:column;align-items:flex-start;padding:0 28px 24px}.cvi>.lt{margin-top:-48px}.cvt{width:100%}.cva{flex-wrap:wrap}
+ .meta{gap:6px 16px}.meta i{display:none}
+}
+.chip{max-width:100%;white-space:normal;line-height:1.3}
+.fit{flex:none}
+.rc small,.cc small{overflow-wrap:anywhere}
+.stp li.a{flex:none}.stp li.a em{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -1365,10 +1381,12 @@ function render(){
  if(TOUR.includes(h)&&S.tour!==null)S.tour=TOUR.indexOf(h);
  if(h==='dataroom'&&S.tour!==null&&S.eoi.ghaf!=='accepted')S.eoi.ghaf='accepted';
  app.innerHTML=(demo?demoBar(h):`<section class="proto" aria-label="${S.lang==='ar'?'تنبيه النموذج الأولي':'Prototype notice'}"><span class="prl">${t('proto')}</span><span class="prs">${t('protoS')}</span></section>`)+html;
- saveDemo();startAnims();spy();const sbn=document.querySelector('.sb nav');const sba=sbn&&sbn.querySelector('a.on');if(sba&&sbn.scrollWidth>sbn.clientWidth){const r=sba.getBoundingClientRect(),q=sbn.getBoundingClientRect();sbn.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)}
+ saveDemo();startAnims();spy();fitHead();const sbn=document.querySelector('.sb nav');const sba=sbn&&sbn.querySelector('a.on');if(sba&&sbn.scrollWidth>sbn.clientWidth){const r=sba.getBoundingClientRect(),q=sbn.getBoundingClientRect();sbn.scrollLeft+=(r.left+r.width/2)-(q.left+q.width/2)}
  if(h==='demo')demoModal();
  if(h.startsWith('s-'))requestAnimationFrame(()=>document.getElementById(h)?.scrollIntoView());
 }
+function fitHead(){const h=document.documentElement,phi=document.querySelector('.ph .phi');h.classList.remove('navc');if(phi&&phi.scrollWidth>phi.clientWidth+1)h.classList.add('navc')}
+let fitT;addEventListener('resize',()=>{clearTimeout(fitT);fitT=setTimeout(fitHead,80)});document.fonts&&document.fonts.ready.then(fitHead);
 function spy(){const links=[...document.querySelectorAll('.pn a[data-nav]')];if(!links.length||!('IntersectionObserver' in window))return;
  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>{const on=a.dataset.nav===e.target.id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current')})})},{rootMargin:'-45% 0px -50% 0px'});
  NAVS.forEach(([id])=>{const el=document.getElementById(id);if(el)io.observe(el)})}
