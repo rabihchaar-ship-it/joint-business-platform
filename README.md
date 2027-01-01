@@ -5,4 +5,4 @@ A clickable, bilingual (Arabic and English) concept prototype of the Council's m
 - English: https://rabihchaar-ship-it.github.io/joint-business-platform/
 - Arabic: https://rabihchaar-ship-it.github.io/joint-business-platform/ar/
 
-Version 1.5 · 31 December 2026
+Version 1.5 · 1 January 2027
