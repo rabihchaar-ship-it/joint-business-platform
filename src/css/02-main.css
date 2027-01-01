@@ -645,3 +645,17 @@ body.mopen{overflow:hidden}
 .mc:has(.msg){padding-bottom:104px}
 /* v1.8: phones draw only the sections near the screen */
 #s-services,#s-how,#s-sides,#s-trust,#s-faq,#s-register{content-visibility:auto;contain-intrinsic-size:auto 1100px}
+
+/* v1.9 lighter demo controls on phones: one row, the rest behind a toggle */
+.dbm{display:none}
+@media(max-width:560px){
+ .dbar{padding:8px 14px;gap:8px}
+ .dbm{display:inline-flex;gap:6px;margin-inline-start:auto;min-height:40px;padding:0 12px}
+ .dbm>svg:last-child{font-size:11px;transition:transform .2s}
+ .dbar.open .dbm{background:rgba(255,255,255,.12)}
+ .dbar.open .dbm>svg:last-child{transform:rotate(180deg)}
+ .dbar:not(.open) .dbv,.dbar:not(.open) .dba{display:none}
+ .dbar.open .dba{margin-inline-start:0}
+}
+@media(max-width:380px){.dbm>span{display:none}.dbm{width:44px;padding:0;justify-content:center}.dbm>svg:last-child{display:none}}
+@media(pointer:coarse) and (max-width:560px){.dbm{min-height:44px}}

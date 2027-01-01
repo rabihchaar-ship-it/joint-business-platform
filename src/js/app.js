@@ -313,7 +313,7 @@ g4:'The full platform will process personal data under the UAE’s Federal Decre
 q5:'Who runs the platform?',a5q:'The Joint UAE–Lebanon Business Council, through its secretariat. Admission decisions rest with its joint vetting committee.',
 q6:'What happens after I register interest?',a6q:'Once the platform opens, the secretariat contacts you to start your application. In this prototype, the form is not yet connected.',
 ctaT2:'Register Your Company’s Interest',ctaS2:'Tell the Council secretariat about your company and what it seeks. It takes under a minute.',
-ver:'Concept prototype v1.8 · 1 January 2027',
+ver:'Concept prototype v1.9 · 1 January 2027',
 rgT:'Register Interest',rgS:'Tell the Council secretariat about your company. Fields marked * are required.',
 rgNote:'<b>Prototype:</b> this form is not yet connected. Nothing you enter is sent or stored.',
 rgP:'Purpose',rgP1:'Register interest',rgP2:'General enquiry',rgP3:'Feedback on this prototype',
@@ -362,7 +362,7 @@ g4:'ستعالج المنصة الكاملة البيانات الشخصية و�
 q5:'من يدير المنصة؟',a5q:'يديرها مجلس الأعمال الإماراتي اللبناني المشترك عبر أمانته العامة، وتعود قرارات القبول إلى لجنة التدقيق المشتركة التابعة له.',
 q6:'ماذا يحدث بعد تسجيل اهتمامي؟',a6q:'عند إطلاق المنصة، تتواصل معك الأمانة العامة لبدء طلب الانضمام. أما في هذا النموذج الأولي، فالنموذج غير متصل بعد.',
 ctaT2:'سجّل اهتمام شركتك',ctaS2:'عرّف الأمانة العامة للمجلس بشركتك وبما تبحث عنه، في أقل من دقيقة.',
-ver:'نموذج أولي، الإصدار 1.8 · 1 يناير 2027',
+ver:'نموذج أولي، الإصدار 1.9 · 1 يناير 2027',
 rgT:'تسجيل الاهتمام',rgS:'عرّف الأمانة العامة للمجلس بشركتك. الحقول المشار إليها بعلامة * إلزامية.',
 rgNote:'<b>نموذج أولي:</b> هذا النموذج غير متصل بعد، ولا يُرسَل أو يُحفَظ أيٌّ مما تُدخله.',
 rgP:'الغرض',rgP1:'تسجيل الاهتمام',rgP2:'استفسار عام',rgP3:'ملاحظات على هذا النموذج الأولي',
@@ -394,7 +394,7 @@ ivOppT:'استثمارات أقلية في شركات أغذية زراعية ل
 
 /* =============== v1.8: messaging, search, assistant, screen titles =============== */
 Object.assign(T.en,{
- mMsg:'Messages',msgT:'Messages',msgS:'Private conversations between companies that have both agreed to talk.',msgThreads:'Conversations',
+ dbCtl:'Demo controls',mMsg:'Messages',msgT:'Messages',msgS:'Private conversations between companies that have both agreed to talk.',msgThreads:'Conversations',
  msgNone:'No conversations yet',msgNoneS:'A conversation opens once both sides agree: when you accept an expression of interest, or an owner accepts yours.',msgGoMine:'Review Interest Received',
  msgAgreed:'Both sides agreed on {d}',msgPrivate:'Only your two companies can read this conversation.',msgRe:'About',
  msgPh:'Write a message',msgSend:'Send',msgSuggest:'Suggest a Reply',msgNow:'Just now',msgBtn:'Message',msgToast:'Message sent',
@@ -419,7 +419,7 @@ Object.assign(T.en,{
  askMargin:'Gross margin was 31% in 2025, up from 28% in 2024 (Financial statements 2023–2025, page 6).'
 });
 Object.assign(T.ar,{
- mMsg:'الرسائل',msgT:'الرسائل',msgS:'محادثات خاصة بين الشركات التي وافق طرفاها على التواصل.',msgThreads:'المحادثات',
+ dbCtl:'أدوات العرض',mMsg:'الرسائل',msgT:'الرسائل',msgS:'محادثات خاصة بين الشركات التي وافق طرفاها على التواصل.',msgThreads:'المحادثات',
  msgNone:'لا توجد محادثات بعد',msgNoneS:'تبدأ المحادثة بعد موافقة الطرفين: عند قبولك إبداء اهتمام، أو قبول صاحب الفرصة اهتمامك.',msgGoMine:'مراجعة الاهتمام الوارد',
  msgAgreed:'وافق الطرفان في {d}',msgPrivate:'لا يطّلع على هذه المحادثة سوى شركتيكما.',msgRe:'بشأن',
  msgPh:'اكتب رسالة',msgSend:'إرسال',msgSuggest:'اقتراح رد',msgNow:'الآن',msgBtn:'مراسلة',msgToast:'أُرسلت الرسالة',
@@ -874,11 +874,12 @@ function register(){
  <div class="ma"><button class="btn lg" type="submit">${t('rgSend')} ${ic('paper-plane','flip')}</button></div></form><div class="rgdone" id="regDone" hidden>${ic('circle-check')}<h2>${t('rgDoneT')}</h2><p>${t('rgDone')}</p><a class="btn ghost" href="#home">${t('backHome')}</a></div></div></div></main>`+pubFoot()}
 function legal(k){const tt=k==='terms'?'tmT':'pvT',items=t(k==='terms'?'tm':'pv');
  return pubHead()+`<main id="main" tabindex="-1" class="lpg"><div class="wrap narrow"><a class="lk back" href="#home">${ic('arrow-left','flip')} ${t('backHome')}</a><div class="card pad lg"><h1>${t(tt)}</h1><p class="note">${ic('circle-info')}<span>${t('lgDraft')}</span></p><ol class="lgl">${items.map(x=>`<li>${x}</li>`).join('')}</ol><p class="tiny muted">${t('ver')}</p></div></div></main>`+pubFoot()}
+let DBO=false;
 function demoBar(h){
  const ti=TOUR.indexOf(h),on=S.tour!==null,view=h==='investor'?'inv':h==='committee'?'com':'mem';
  const cap=ti>=0?t('tc')[ti].replace('{build}',t('build')).replace('{sign}',t('signBtn')):'';
  const tour=on?(ti>=0?`<div class="dbt"><span class="dbs">${t('dbStep')} ${ti+1} ${t('dbOf')} ${TOUR.length}</span><span class="dbc">${cap}</span><span class="dbn">${ti>0?`<button class="btn sm ghost" data-tour="${ti-1}">${ic('arrow-left','flip')} ${t('dbPrev')}</button>`:''}<button class="btn sm" data-tour="${ti+1}">${ti<TOUR.length-1?t('dbNext'):t('dbDone')} ${ic('arrow-right','flip')}</button></span></div>`:`<div class="dbt"><span class="dbc">${S.tour>=TOUR.length?t('tourEnd'):''}</span><span class="dbn">${S.tour<TOUR.length?`<button class="btn sm" data-tour="${S.tour}">${t('dbResume')} ${ic('arrow-right','flip')}</button>`:''}</span></div>`):'';
- return `<div class="dbar" role="region" aria-label="${t('dbIll')}"><div class="dbr"><span class="exb">${ic('circle-info')} <span class="dbl">${t('dbIll')}</span><span class="dbsh">${S.lang==='ar'?'عرض توضيحي':'Illustrative demo'}</span></span><div class="seg dbv" role="group" aria-label="${t('dbView')}">${[['mem','vMem','member'],['inv','vInv','investor'],['com','vCom','committee']].map(([v,k,r])=>`<a href="#${r}" class="${view===v?'on':''}" ${view===v?'aria-current="page"':''}>${t(k).split(' · ').map((x,j)=>j?`<span class="vc">&nbsp;· ${x}</span>`:x).join('')}</a>`).join('')}</div><span class="dba">${on?'':`<button class="btn sm ghost dbt0" data-tour="0" aria-label="${t('dbTour')}">${ic('play')} <span class="dbtl">${t('dbTour')}</span><span class="tsh">${S.lang==='ar'?'الجولة':'Tour'}</span></button>`}<button class="btn sm ghost dbi" data-reset aria-label="${t('dbReset')}">${ic('rotate-left')} <span>${t('dbReset')}</span></button><a class="btn sm ghost dbi" href="#home" data-exit aria-label="${t('dbExit')}">${ic('xmark')} <span>${t('dbExit')}</span></a></span></div>${tour}</div>`}
+ return `<div class="dbar${DBO?' open':''}" role="region" aria-label="${t('dbIll')}"><div class="dbr"><span class="exb">${ic('circle-info')} <span class="dbl">${t('dbIll')}</span><span class="dbsh">${S.lang==='ar'?'عرض توضيحي':'Illustrative demo'}</span></span><button type="button" class="btn sm ghost dbm" data-dbm aria-expanded="${DBO}" aria-label="${t('dbCtl')}">${ic('sliders')} <span>${t('dbCtl')}</span>${ic('chevron-down')}</button><div class="seg dbv" role="group" aria-label="${t('dbView')}">${[['mem','vMem','member'],['inv','vInv','investor'],['com','vCom','committee']].map(([v,k,r])=>`<a href="#${r}" class="${view===v?'on':''}" ${view===v?'aria-current="page"':''}>${t(k).split(' · ').map((x,j)=>j?`<span class="vc">&nbsp;· ${x}</span>`:x).join('')}</a>`).join('')}</div><span class="dba">${on?'':`<button class="btn sm ghost dbt0" data-tour="0" aria-label="${t('dbTour')}">${ic('play')} <span class="dbtl">${t('dbTour')}</span><span class="tsh">${S.lang==='ar'?'الجولة':'Tour'}</span></button>`}<button class="btn sm ghost dbi" data-reset aria-label="${t('dbReset')}">${ic('rotate-left')} <span>${t('dbReset')}</span></button><a class="btn sm ghost dbi" href="#home" data-exit aria-label="${t('dbExit')}">${ic('xmark')} <span>${t('dbExit')}</span></a></span></div>${tour}</div>`}
 function demoModal(){const m=modal(`<div class="row"><h2>${t('dmT')}</h2><button class="ib" data-close aria-label="${t('closeM')}" style="margin-inline-start:auto">${ic('xmark')}</button></div><p>${t('dmS')}</p><div class="ma dmb"><button class="btn ghost" data-free>${t('dmFree')}</button><button class="btn" data-start>${ic('play')} ${t('dmTour')}</button></div>`);
  m.querySelector('[data-start]').onclick=()=>{m.remove();S.tour=0;saveDemo();location.hash=TOUR[0]};m.querySelector('[data-free]').onclick=()=>{m.remove();S.tour=null;saveDemo();location.hash='member'};m.querySelector('[data-start]').focus()}
 
@@ -921,6 +922,7 @@ document.addEventListener('click',e=>{
  if(b.matches('[data-menu]')){const p=document.getElementById('pmenu');const o=p.hidden;p.hidden=!o;b.setAttribute('aria-expanded',o);document.body.classList.toggle('mopen',o);if(o)p.querySelector('a')?.focus();return}
  if(b.matches('[data-skip]')){const m=document.getElementById('main');m?.focus();m?.scrollIntoView();return}
  if(b.matches('[data-demo]')){demoModal();return}
+ if(b.matches('[data-dbm]')){DBO=!DBO;b.closest('.dbar')?.classList.toggle('open',DBO);b.setAttribute('aria-expanded',String(DBO));return}
  if(b.dataset.tour!==undefined){const n=+b.dataset.tour;S.tour=n>=TOUR.length?null:n;saveDemo();if(n>=TOUR.length){location.hash='member';setTimeout(()=>toast(t('tourEnd')),60)}else location.hash=TOUR[n];return}
  if(b.matches('[data-reset]')){const tour=S.tour!==null;Object.assign(S,DEMO0());if(tour)S.tour=0;saveDemo();const to=tour?TOUR[0]:'member';if(location.hash.slice(1)===to)render();else location.hash=to;return}
  if(b.matches('[data-clear]')){S.dirSec='';S.oppSec='';render();return}
