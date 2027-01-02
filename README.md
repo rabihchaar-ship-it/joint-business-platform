@@ -2,12 +2,12 @@
 
 The business platform of the Joint UAE–Lebanon Business Council.
 
-A clickable, bilingual (Arabic and English) concept prototype, prepared for review. Companies, people and opportunities are sample data. The home page opens with the film Introducing Wisal, in English (3 min 24 s) and in Arabic with an Arabic voice (3 min 38 s), each with a transcript (files in `media/`).
+A clickable, bilingual (Arabic and English) concept prototype, prepared for review. Companies, people and opportunities are sample data. The home page opens with the film Introducing Wisal, in English (3 min 24 s) and in Arabic (3 min 38 s), narrated by the same voice, each with a transcript (files in `media/`).
 
 - English: https://rabihchaar-ship-it.github.io/joint-business-platform/
 - Arabic: https://rabihchaar-ship-it.github.io/joint-business-platform/ar/
 
-Version 1.11 · 2 January 2027
+Version 1.12 · 2 January 2027
 
 ## Editing
 
