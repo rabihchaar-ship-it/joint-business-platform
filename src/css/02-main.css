@@ -669,3 +669,45 @@ body.mopen{overflow:hidden}
 .hftx details[open] summary svg{transform:rotate(180deg)}
 .hftx ol{margin:10px 0 0;padding:22px 26px;list-style:none;text-align:start;background:#fff;border:1px solid var(--line);border-radius:18px;display:grid;gap:10px;color:var(--tx);font-size:16px;line-height:1.6}
 @media(prefers-reduced-motion:reduce){.hftx summary svg{transition:none}}
+
+/* v1.11 · key numbers: the digits turn once on counter drums, then the figure is plain text again */
+.stats3 b.drumming{background:none;color:var(--g2)}
+.dnum{direction:ltr;unicode-bidi:isolate}
+.drum{display:inline-block;position:relative;vertical-align:baseline;line-height:inherit;perspective:600px;-webkit-mask:linear-gradient(transparent,#000 22% 78%,transparent);mask:linear-gradient(transparent,#000 22% 78%,transparent)}
+.drum>u{visibility:hidden;text-decoration:none}
+.drum>i{position:absolute;inset:0;font-style:normal;transform-style:preserve-3d;transform:translateZ(calc(-1.539lh)) rotateX(0deg);transition:transform 1.1s cubic-bezier(.22,.8,.24,1)}
+.drum s{position:absolute;inset:0;height:1lh;text-decoration:none;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.stats3 b.drumming :is(.dtx,.drum s){background:linear-gradient(135deg,#5b9c57,#2E5E33) no-repeat;background-size:var(--bw) var(--bh);background-position:var(--bx,0) var(--by,0);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* v1.11 · matchmaking: a deck with two cards visible behind the front one; it turns on its own and pauses on a click */
+.mpanel{height:auto;display:grid;perspective:1400px;perspective-origin:50% 0%;padding-top:58px;margin-top:28px;cursor:pointer}
+.mp{position:relative;inset:auto;grid-area:1/1;width:100%;max-width:720px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 32px 30px;box-shadow:0 1px 2px rgba(21,33,26,.04),0 14px 28px -22px rgba(21,45,26,.35);opacity:1;visibility:hidden;transform-origin:50% 0;transform:translate3d(0,-76px,-240px);transition:transform .7s cubic-bezier(.22,.8,.24,1),opacity .45s,visibility 0s .7s,box-shadow .5s}
+.mp:has(~ .mp.on){transform:translate3d(0,26px,70px);opacity:0}
+.mp.on{visibility:visible;opacity:1;transform:none;z-index:3;box-shadow:0 2px 4px rgba(21,33,26,.05),0 28px 56px -24px rgba(21,45,26,.32);transition-delay:0s}
+.mp.on+.mp,.mpanel:has(>.mp:last-child.on)>.mp:first-child{visibility:visible;opacity:1;transform:translate3d(0,-27px,-80px);z-index:2;transition-delay:0s}
+.mp.on+.mp+.mp,.mpanel:has(>.mp:last-child.on)>.mp:nth-child(2),.mpanel:has(>.mp:nth-last-child(2).on)>.mp:first-child{visibility:visible;opacity:1;transform:translate3d(0,-52px,-160px);z-index:1;transition-delay:0s}
+.mp>*{transition:opacity .3s}.mp:not(.on)>*{opacity:0}
+.mp.on::after{content:"";position:absolute;inset-inline-start:28px;bottom:0;height:3px;width:0;border-radius:3px;background:var(--g)}.mmx.run .mp.on::after{animation:mmfill 3.6s linear forwards}
+@keyframes mmfill{to{width:calc(100% - 56px)}}
+.mmx.paused .mp.on::after{animation-play-state:paused}
+.mmp{display:flex;align-items:center;gap:8px;margin:18px auto 0;min-height:36px;padding:0 16px;border-radius:999px;border:1px solid var(--line2);background:#fff;color:var(--dk);font-weight:600;font-size:14px}
+.mmp svg{font-size:12px;color:var(--g)}.mmp:hover{border-color:var(--g)}
+@media(pointer:coarse){.mmp{min-height:44px}}
+@media(max-width:560px){.mp{padding:22px 18px 24px}.mpanel{padding-top:48px}.mp.on::after{inset-inline-start:18px}@keyframes mmfill{to{width:calc(100% - 36px)}}}
+@media(prefers-reduced-motion:reduce){.mmp{display:none}.mpanel{cursor:auto}}
+
+/* v1.11 · governance: a stack of four plates beside the cards; the layer in focus lifts the plates above it. On phones it stays in view while the cards scroll */
+.gvw{display:grid;align-items:center;gap:32px}
+.plates{display:grid;place-items:center;height:340px}
+.iso{position:relative;width:196px;height:196px;transform-style:preserve-3d;transform:translateY(78px) rotateX(58deg) rotateZ(-42deg)}
+[dir=rtl] .iso{transform:translateY(78px) rotateX(58deg) rotateZ(42deg)}
+.iso>div{position:absolute;inset:0;display:grid;place-items:center;border-radius:22px;background:#fff;border:1px solid var(--line2);color:var(--g);transform:translateZ(calc(var(--i)*40px));transition:transform .6s cubic-bezier(.22,.8,.24,1),background .4s,color .4s;box-shadow:-1px 1px 0 #DDE4DB,-2px 2px 0 #DDE4DB,-3px 3px 0 #D3DBD1,-4px 4px 0 #D3DBD1,-5px 5px 0 #C9D3C7,-22px 26px 30px -12px rgba(21,33,26,.16)}
+[dir=rtl] .iso>div{box-shadow:1px 1px 0 #DDE4DB,2px 2px 0 #DDE4DB,3px 3px 0 #D3DBD1,4px 4px 0 #D3DBD1,5px 5px 0 #C9D3C7,22px 26px 30px -12px rgba(21,33,26,.16)}
+.iso>div.sel{background:var(--g);color:#fff;border-color:var(--g)}
+.iso>div.sel~div{transform:translateZ(calc(var(--i)*40px + 82px))}
+.iso svg.i{width:40%;height:40%}
+.gvk{transition:box-shadow .4s,border-color .4s}.gvk.sel{box-shadow:0 2px 4px rgba(21,33,26,.05),0 28px 56px -24px rgba(21,45,26,.32);border-color:var(--line2)}
+@media(min-width:1101px){.gvw{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr)}.gov4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1100px){.gvw{grid-template-columns:minmax(0,1fr);gap:8px}.plates{height:280px}}
+@media(max-width:560px){.plates{height:250px}.iso{width:146px;height:146px;transform:translateY(62px) rotateX(58deg) rotateZ(-42deg)}[dir=rtl] .iso{transform:translateY(62px) rotateX(58deg) rotateZ(42deg)}.iso>div{border-radius:18px;transform:translateZ(calc(var(--i)*31px))}.iso>div.sel~div{transform:translateZ(calc(var(--i)*31px + 63px))}}
+@media(max-width:560px) and (min-height:700px){.plates{position:sticky;top:77px;z-index:2;height:214px;background:linear-gradient(#fff 88%,rgba(255,255,255,0))}.iso{width:120px;height:120px;transform:translateY(50px) rotateX(58deg) rotateZ(-42deg)}[dir=rtl] .iso{transform:translateY(50px) rotateX(58deg) rotateZ(42deg)}.iso>div{border-radius:15px;transform:translateZ(calc(var(--i)*26px))}.iso>div.sel~div{transform:translateZ(calc(var(--i)*26px + 53px))}}
