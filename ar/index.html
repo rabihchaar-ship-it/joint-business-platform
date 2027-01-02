@@ -749,6 +749,16 @@ body.mopen{overflow:hidden}
 }
 @media(max-width:380px){.dbm>span{display:none}.dbm{width:44px;padding:0;justify-content:center}.dbm>svg:last-child{display:none}}
 @media(pointer:coarse) and (max-width:560px){.dbm{min-height:44px}}
+/* v1.10: film transcript under the film */
+.hftx{margin:18px auto 0;max-width:780px;text-align:center}
+.hftx summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;color:var(--g2);cursor:pointer;list-style:none;transition:background .2s}
+.hftx summary::-webkit-details-marker{display:none}
+.hftx summary:hover{background:var(--soft)}
+.hftx summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hftx summary svg{width:12px;height:12px;transition:transform .3s}
+.hftx details[open] summary svg{transform:rotate(180deg)}
+.hftx ol{margin:10px 0 0;padding:22px 26px;list-style:none;text-align:start;background:#fff;border:1px solid var(--line);border-radius:18px;display:grid;gap:10px;color:var(--tx);font-size:16px;line-height:1.6}
+@media(prefers-reduced-motion:reduce){.hftx summary svg{transition:none}}
 </style>
 </head>
 <body>
@@ -771,7 +781,7 @@ heroT:'Where Emirati and Lebanese Companies Meet and Do Business',
 heroS:'Wisal is the business platform of the Joint UAE–Lebanon Business Council. Every company is vetted by a joint committee of both sides, every profile is checked by AI, and every opportunity is reviewed before it goes live.',
 explore:'Explore the Platform',
 t1:'Joint vetting committee',t2:'AI-verified profiles',t3:'Arabic and English',
-hvBar:'Matchmaking',filmBtn:'Watch the Film',filmD:'2 min 56 s',filmPlay:'Play the film Introducing Wisal, 2 minutes 56 seconds',hvEx:'Illustrative example',hvSeek:'Seeking private-sector investment<br>USD 3–5 million',hvInv:'Agri-food investor<br>Abu Dhabi',hvMatch:'AI match',
+hvBar:'Matchmaking',filmBtn:'Watch the Film',filmD:'3 min 24 s',filmPlay:'Play the film Introducing Wisal, 3 minutes 24 seconds',filmTx:'Read the film transcript',hvEx:'Illustrative example',hvSeek:'Seeking private-sector investment<br>USD 3–5 million',hvInv:'Agri-food investor<br>Abu Dhabi',hvMatch:'AI match',
 hs1:'Posted',hs2:'Reviewed',hs3:'Interest',hs4:'Accepted',hs5:'Data room',
 hvV:'Both companies vetted by the joint committee',hvD:'Data room open · view-only',hvB1:'AI-verified profiles',
 statLead:'The momentum is there. The platform keeps it going between events.',
@@ -914,7 +924,7 @@ heroT:'حيث تلتقي الشركات الإماراتية واللبناني�
 heroS:'وصال هي منصة الأعمال التابعة لمجلس الأعمال الإماراتي اللبناني المشترك. تخضع كل شركة لتدقيق لجنة مشتركة من الجانبين، ويُراجَع كل ملف بالذكاء الاصطناعي، وتُدقَّق كل فرصة قبل إتاحتها.',
 explore:'استكشف المنصة',
 t1:'لجنة تدقيق مشتركة',t2:'ملفات موثّقة بالذكاء الاصطناعي',t3:'بالعربية والإنجليزية',
-hvBar:'المطابقة',filmBtn:'شاهد الفيلم',filmD:'دقيقتان و56 ثانية',filmPlay:'تشغيل فيلم «نقدّم لكم وصال»، مدته دقيقتان و56 ثانية',hvEx:'مثال توضيحي',hvSeek:'تبحث عن استثمار من القطاع الخاص<br>3–5 ملايين دولار',hvInv:'مستثمر في الأغذية الزراعية<br>أبوظبي',hvMatch:'توافق',
+hvBar:'المطابقة',filmBtn:'شاهد الفيلم',filmD:'3 دقائق و38 ثانية',filmPlay:'تشغيل فيلم «نقدّم لكم وصال»، مدته 3 دقائق و38 ثانية',filmTx:'اقرأ نص الفيلم',hvEx:'مثال توضيحي',hvSeek:'تبحث عن استثمار من القطاع الخاص<br>3–5 ملايين دولار',hvInv:'مستثمر في الأغذية الزراعية<br>أبوظبي',hvMatch:'توافق',
 hs1:'النشر',hs2:'المراجعة',hs3:'الاهتمام',hs4:'القبول',hs5:'غرفة البيانات',
 hvV:'الشركتان مدقَّقتان من اللجنة المشتركة',hvD:'غرفة البيانات مفتوحة · للعرض فقط',hvB1:'ملفات موثّقة بالذكاء الاصطناعي',
 statLead:'الزخم قائم، والمنصة تحافظ عليه بين الفعاليات.',
@@ -1068,7 +1078,7 @@ g4:'The full platform will process personal data under the UAE’s Federal Decre
 q5:'Who runs the platform?',a5q:'The Joint UAE–Lebanon Business Council, through its secretariat. Admission decisions rest with its joint vetting committee.',
 q6:'What happens after I register interest?',a6q:'Once the platform opens, the secretariat contacts you to start your application. In this prototype, the form is not yet connected.',
 ctaT2:'Register Your Company’s Interest',ctaS2:'Tell the Council secretariat about your company and what it seeks. It takes under a minute.',
-ver:'Concept prototype v1.9 · 1 January 2027',
+ver:'Concept prototype v1.10 · 2 January 2027',
 rgT:'Register Interest',rgS:'Tell the Council secretariat about your company. Fields marked * are required.',
 rgNote:'<b>Prototype:</b> this form is not yet connected. Nothing you enter is sent or stored.',
 rgP:'Purpose',rgP1:'Register interest',rgP2:'General enquiry',rgP3:'Feedback on this prototype',
@@ -1117,7 +1127,7 @@ g4:'ستعالج المنصة الكاملة البيانات الشخصية و�
 q5:'من يدير المنصة؟',a5q:'يديرها مجلس الأعمال الإماراتي اللبناني المشترك عبر أمانته العامة، وتعود قرارات القبول إلى لجنة التدقيق المشتركة التابعة له.',
 q6:'ماذا يحدث بعد تسجيل اهتمامي؟',a6q:'عند إطلاق المنصة، تتواصل معك الأمانة العامة لبدء طلب الانضمام. أما في هذا النموذج الأولي، فالنموذج غير متصل بعد.',
 ctaT2:'سجّل اهتمام شركتك',ctaS2:'عرّف الأمانة العامة للمجلس بشركتك وبما تبحث عنه، في أقل من دقيقة.',
-ver:'نموذج أولي، الإصدار 1.9 · 1 يناير 2027',
+ver:'نموذج أولي، الإصدار 1.10 · 2 يناير 2027',
 rgT:'تسجيل الاهتمام',rgS:'عرّف الأمانة العامة للمجلس بشركتك. الحقول المشار إليها بعلامة * إلزامية.',
 rgNote:'<b>نموذج أولي:</b> هذا النموذج غير متصل بعد، ولا يُرسَل أو يُحفَظ أيٌّ مما تُدخله.',
 rgP:'الغرض',rgP1:'تسجيل الاهتمام',rgP2:'استفسار عام',rgP3:'ملاحظات على هذا النموذج الأولي',
@@ -1415,9 +1425,10 @@ function mini(k){
  if(k==='gw')return `<div class="mv mgw"><div>${flag('AE')}<i></i><i></i><i></i></div><div>${flag('LB')}<i></i><i></i><i></i></div></div>`;
  return `<div class="mv mcon"><span class="rm">RM</span><div><i></i><i></i></div><span class="chip red">${t('pilot')}</span></div>`;
 }
+const FTX={"en": ["Introducing Wisal.", "Wisal is the business platform of the Joint UAE–Lebanon Business Council: one trusted place for Emirati and Lebanese companies to meet and do business.", "It works in Arabic and English, with one click to switch.", "Members get five services. The directory, matchmaking, events and government services are free, and the concierge is a fee-based pilot.", "Let's follow one company, Cedar Fresh Produce. Rana pastes its website, and AI drafts the profile in both languages.", "AI checks her documents, and the joint vetting committee makes the decision.", "One agreement, with non-disclosure terms, is signed electronically.", "Once approved, Rana's home shows her matches and new interest in her opportunity.", "She can also search in plain words, such as agri-food investors in Abu Dhabi, and see the closest matches first.", "The directory lists vetted companies from both countries, each with a match score.", "In Opportunities, she finds a UAE retail chain looking for a year-round vegetable supplier.", "She expresses interest to fulfil it, and the owner decides.", "Her own opportunity has interest too. She accepts Ghaf Food Security Investments, a 94% fit.", "That opens a view-only data room, where AI answers questions from the documents.", "Once both sides agree, the two companies talk directly. Ghaf proposes a video call, and Rana accepts it.", "The AI assistant answers her questions too, such as how to open a branch in the UAE, and points her to the right service.", "Government services link to the chambers and ministries of both countries.", "She accepts invitations to private events, and follows webinars and trade data.", "For more help, the concierge pilot gives her a relationship manager who calls back.", "And her company profile is always one click away, under her name.", "Wisal. Two economies, one trusted platform."], "ar": ["نقدّم لكم «وصال».", "«وصال» هي منصة الأعمال التابعة لمجلس الأعمال الإماراتي اللبناني المشترك، وهي وجهة واحدة موثوقة تلتقي فيها الشركات الإماراتية واللبنانية وتعقد فيها أعمالها.", "تعمل المنصة باللغتين العربية والإنجليزية، مع إمكانية التبديل بينهما بنقرة واحدة.", "يحصل الأعضاء على خمس خدمات؛ إذ يُتاح دليل الشركات ومطابقة الفرص والفعاليات والخدمات الحكومية مجانًا، في حين تُقدَّم خدمة الدعم المتقدّم بصورة تجريبية مقابل رسوم.", "لنتابع إحدى الشركات، وهي سيدار للمنتجات الطازجة. تلصق رنا رابط موقع الشركة، فيُعِدّ الذكاء الاصطناعي ملفها التعريفي باللغتين.", "يفحص الذكاء الاصطناعي مستنداتها، وتتخذ لجنة التدقيق المشتركة القرار.", "اتفاقية عضوية واحدة تتضمن بنود عدم الإفصاح، وتُوقَّع إلكترونيًا.", "بعد الاعتماد، تعرض صفحة رنا الرئيسية مطابقاتها المقترحة، وإبداءات الاهتمام الجديدة بفرصتها.", "ويمكنها البحث بلغة بسيطة، كأن تكتب: مستثمرون في الأغذية الزراعية في أبوظبي، فتظهر أقرب النتائج أولًا.", "يعرض الدليل شركات مدقَّقة من البلدين، لكلٍّ منها درجة توافق.", "وفي قسم الفرص، تجد سلسلة متاجر إماراتية تبحث عن مورّد للخضروات على مدار العام.", "تُبدي رنا اهتمامها بتلبية هذا الاحتياج، ويعود القرار إلى صاحب الفرصة.", "وتتلقى فرصتها بدورها إبداءات اهتمام، فتقبل شركة غاف للاستثمار في الأمن الغذائي، بنسبة توافق 94%.", "ويفتح ذلك غرفة بيانات للعرض فقط، يجيب فيها الذكاء الاصطناعي عن الأسئلة استنادًا إلى المستندات.", "بعد موافقة الطرفين، تتواصل الشركتان مباشرة. تقترح غاف اتصالًا مرئيًا، وتقبله رنا.", "ويجيب المساعد الذكي عن أسئلتها أيضًا، كطريقة فتح فرع في الإمارات، ويرشدها إلى الخدمة المناسبة.", "توفّر الخدمات الحكومية روابط إلى الغرف والوزارات في البلدين.", "وتقبل رنا دعوات لحضور فعاليات خاصة، وتتابع الندوات عبر الإنترنت والبيانات التجارية.", "وللحصول على مساعدة إضافية، تتيح لها خدمة الدعم المتقدّم التجريبية مدير علاقات يعاود الاتصال بها.", "ويبقى الملف التعريفي لشركتها في متناولها دائمًا، بنقرة واحدة على اسمها.", "اقتصادان، ومنصة واحدة موثوقة."]};
 function heroFilm(){
- const HAS={en:1,ar:0},lg=S.lang==='ar'&&HAS.ar?'ar':'en',base=/\/ar\/(index\.html)?$/.test(location.pathname)?'../media/':'media/';
- return `<figure class="hfilm" id="s-film"><div class="hfv"><video id="hfilmv" preload="none" playsinline poster="${base}wisal-film-${lg}.jpg" aria-label="${t('filmPlay')}"><source src="${base}wisal-film-${lg}.mp4" type="video/mp4"></video><button type="button" class="hfplay" data-film><span class="hfbtn"><span class="hfpi">${ic('play')}</span>${t('filmBtn')}<small>· ${t('filmD')}</small></span></button></div></figure>`}
+ const HAS={en:1,ar:1},lg=S.lang==='ar'&&HAS.ar?'ar':'en',base=/\/ar\/(index\.html)?$/.test(location.pathname)?'../media/':'media/';
+ return `<figure class="hfilm" id="s-film"><div class="hfv"><video id="hfilmv" preload="none" playsinline poster="${base}wisal-film-${lg}.jpg" aria-label="${t('filmPlay')}"><source src="${base}wisal-film-${lg}.mp4" type="video/mp4"></video><button type="button" class="hfplay" data-film><span class="hfbtn"><span class="hfpi">${ic('play')}</span>${t('filmBtn')}<small>· ${t('filmD')}</small></span></button></div><figcaption class="hftx"><details><summary>${t('filmTx')} ${ic('chevron-down')}</summary><ol lang="${lg}" dir="${lg==='ar'?'rtl':'ltr'}">${FTX[lg].map(x=>`<li>${x}</li>`).join('')}</ol></details></figcaption></figure>`}
 function heroVisual(){
  const a=co('cedar'),b=co('ghaf');
  return `<div class="hvx" aria-hidden="true"><div class="hwin"><div class="wbar"><i></i><i></i><i></i><span>${t('hvBar')}</span><em class="exb">${ic('circle-info')} ${t('hvEx')}</em></div>

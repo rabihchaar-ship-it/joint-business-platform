@@ -659,3 +659,13 @@ body.mopen{overflow:hidden}
 }
 @media(max-width:380px){.dbm>span{display:none}.dbm{width:44px;padding:0;justify-content:center}.dbm>svg:last-child{display:none}}
 @media(pointer:coarse) and (max-width:560px){.dbm{min-height:44px}}
+/* v1.10: film transcript under the film */
+.hftx{margin:18px auto 0;max-width:780px;text-align:center}
+.hftx summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-size:15px;font-weight:600;color:var(--g2);cursor:pointer;list-style:none;transition:background .2s}
+.hftx summary::-webkit-details-marker{display:none}
+.hftx summary:hover{background:var(--soft)}
+.hftx summary:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hftx summary svg{width:12px;height:12px;transition:transform .3s}
+.hftx details[open] summary svg{transform:rotate(180deg)}
+.hftx ol{margin:10px 0 0;padding:22px 26px;list-style:none;text-align:start;background:#fff;border:1px solid var(--line);border-radius:18px;display:grid;gap:10px;color:var(--tx);font-size:16px;line-height:1.6}
+@media(prefers-reduced-motion:reduce){.hftx summary svg{transition:none}}
